@@ -1,0 +1,1295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Rebuild of Evangelion Decoded</title>
+<meta name="description" content="A viewer&#x27;s guide to the four Rebuild of Evangelion films: what happens in each, what the strange words mean, and how the films got made. Full spoilers.">
+<meta name="theme-color" content="#0b0a0f" data-scheme="dark" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#f6f5f9" data-scheme="light" media="(prefers-color-scheme: light)">
+<meta name="format-detection" content="telephone=no">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Rebuild of Evangelion Decoded">
+<meta property="og:description" content="A viewer&#x27;s guide to the four Rebuild of Evangelion films: what happens in each, what the strange words mean, and how the films got made. Full spoilers.">
+<link rel="canonical" href="https://riskninja2026.github.io/eva-rebuild-guide/">
+<meta property="og:url" content="https://riskninja2026.github.io/eva-rebuild-guide/">
+<meta property="og:image" content="https://riskninja2026.github.io/eva-rebuild-guide/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://riskninja2026.github.io/eva-rebuild-guide/og.png">
+<link rel="apple-touch-icon" href="https://riskninja2026.github.io/eva-rebuild-guide/icon-180.png">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2212%22%20fill%3D%22%23000%22/%3E%3Cpath%20d%3D%22M14%2046V18h22v6H21v5h13v6H21v5h15v6z%22%20fill%3D%22%23fff%22/%3E%3Cpath%20d%3D%22M40%2046l8-28h6l-8%2028z%22%20fill%3D%22%23a78bfa%22/%3E%3C/svg%3E">
+<script>
+/* reader settings are applied before first paint so the page never flashes the wrong theme or size */
+(function(){try{var r=document.documentElement,t=localStorage.getItem('eva-theme'),s=localStorage.getItem('eva-scale');
+if(t==='light'||t==='dark'){r.setAttribute('data-theme',t);}
+if(s==='0.92'||s==='1.12'||s==='1.25'){r.style.setProperty('--scale',s);}}catch(e){}})();
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<!-- web fonts load without blocking the page: on a slow or filtered connection the text is readable at once in system fonts -->
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&amp;family=Noto+Serif+Display:wdth,wght@62.5,900&amp;display=swap" media="print" onload="this.media='all'">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Shippori+Mincho+B1:wght@800&amp;display=swap&amp;text=%E5%BA%8F%E7%A0%B4%E6%80%A5Q%E3%82%B7%E3%83%B3%E6%96%B0%E5%8A%87%E5%A0%B4%E7%89%88%E3%83%B1%E3%83%B4%E3%82%A1%E3%83%B3%E3%82%B2%E3%83%AA%E3%83%B2%E3%82%A8%E3%82%AA%EF%BC%9A%E3%83%BB%3A%7C%E7%B5%B6%E6%9C%9B%E5%B8%8C%E6%84%8F%E5%BF%97%C2%B7%20" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&amp;family=Noto+Serif+Display:wdth,wght@62.5,900&amp;display=swap"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Shippori+Mincho+B1:wght@800&amp;display=swap&amp;text=%E5%BA%8F%E7%A0%B4%E6%80%A5Q%E3%82%B7%E3%83%B3%E6%96%B0%E5%8A%87%E5%A0%B4%E7%89%88%E3%83%B1%E3%83%B4%E3%82%A1%E3%83%B3%E3%82%B2%E3%83%AA%E3%83%B2%E3%82%A8%E3%82%AA%EF%BC%9A%E3%83%BB%3A%7C%E7%B5%B6%E6%9C%9B%E5%B8%8C%E6%84%8F%E5%BF%97%C2%B7%20"></noscript>
+<style>
+/* Phone edition. One reading column, thumb-sized targets, nothing that scrolls sideways.
+   Tables are stacked cards, diagrams are drawn in portrait, and glossary terms open in a bottom sheet. */
+:root{
+  --bg:#0b0a0f; --bg2:#14121b; --bg3:#1e1b29; --fg:#edeae3; --fg2:#c2bccb; --fg3:#958fa3; --line:#2f2b3c;
+  --violet:#a78bfa; --f1:#5aa9f2; --f2:#f2933c; --f3:#f06470; --f4:#63cfa0;
+  --card-bg:#000; --card-fg:#fff;
+  --display:"Noto Serif Display","Hiragino Mincho ProN","Yu Mincho",Georgia,serif;
+  --jp:"Shippori Mincho B1","Hiragino Mincho ProN","Noto Serif CJK JP","Yu Mincho",serif;
+  --body:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue","Hiragino Sans","Noto Sans CJK JP","Yu Gothic",sans-serif;
+  --mono:"IBM Plex Mono",ui-monospace,"SF Mono",Menlo,Consolas,monospace;
+  --bar:54px;
+  color-scheme:dark;
+}
+@media (prefers-color-scheme: light){
+  :root:not([data-theme="dark"]){
+    --bg:#f6f5f9; --bg2:#ffffff; --bg3:#ebe9f1; --fg:#15131b; --fg2:#454052; --fg3:#6a6478; --line:#d8d5e2;
+    --violet:#5b3bc4; --f1:#1767b8; --f2:#b3560a; --f3:#c0283a; --f4:#1a7a58;
+    color-scheme:light;
+  }
+}
+:root[data-theme="light"]{
+  --bg:#f6f5f9; --bg2:#ffffff; --bg3:#ebe9f1; --fg:#15131b; --fg2:#454052; --fg3:#6a6478; --line:#d8d5e2;
+  --violet:#5b3bc4; --f1:#1767b8; --f2:#b3560a; --f3:#c0283a; --f4:#1a7a58;
+  color-scheme:light;
+}
+*{box-sizing:border-box}
+html{font-size:calc(106.25% * var(--scale,1));-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--fg);font-family:var(--body);font-size:1rem;line-height:1.68;-webkit-font-smoothing:antialiased;overflow-wrap:break-word;-webkit-tap-highlight-color:transparent;padding-bottom:calc(var(--bar) + env(safe-area-inset-bottom,0px))}
+html.lock,html.lock body{overflow:hidden}
+.wrap{max-width:680px;margin-inline:auto;padding-left:max(18px,env(safe-area-inset-left,0px));padding-right:max(18px,env(safe-area-inset-right,0px))}
+a{color:var(--violet);text-underline-offset:3px;text-decoration-thickness:1px}
+a[href^="#g-"]{text-decoration-style:dotted;text-decoration-thickness:1.5px}
+a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible{outline:2px solid var(--violet);outline-offset:2px}
+button{font:inherit;color:inherit;touch-action:manipulation}
+p{margin:0}
+.prose{display:grid;gap:1em}
+.prose + .prose{margin-top:1em}
+strong,b{font-weight:700}
+.lab{font-family:var(--mono);font-size:.7rem;letter-spacing:.08em;text-transform:uppercase;color:var(--fg3);line-height:1.5}
+.f1{--fc:var(--f1)} .f2{--fc:var(--f2)} .f3{--fc:var(--f3)} .f4{--fc:var(--f4)}
+
+/* hero */
+.hero{padding-block:calc(26px + env(safe-area-inset-top,0px)) 36px}
+.hero-card{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:12px;align-items:end;margin-top:16px}
+h1{margin:0;min-width:0;font-family:var(--display);font-weight:900;font-stretch:62.5%;text-transform:uppercase;font-size:clamp(2rem,9.6vw,4rem);line-height:.82;letter-spacing:-.01em}
+h1 span{display:block;width:max-content}
+h1 .of{font-size:.42em;line-height:1.1;padding-left:.08em}
+.hero-jp{font-family:var(--jp);font-weight:800;writing-mode:vertical-rl;font-size:clamp(1.7rem,8.6vw,3.4rem);line-height:1;letter-spacing:.06em;color:var(--violet)}
+.dek{font-size:1.08rem;line-height:1.6;margin-top:24px;color:var(--fg2)}
+.strip{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:26px}
+.strip a{display:flex;flex-direction:column;justify-content:space-between;gap:10px;min-height:92px;padding:14px 14px 12px;border:1px solid var(--line);border-top:3px solid var(--fc);border-radius:10px;background:var(--bg2);text-decoration:none;color:var(--fg)}
+.strip a:active{background:var(--bg3)}
+.strip .k{font-family:var(--jp);font-weight:800;font-size:2.1rem;line-height:1;color:var(--fc)}
+.strip .n{font-family:var(--mono);font-size:.72rem;letter-spacing:.05em;color:var(--fg2);line-height:1.4}
+.hint{display:flex;align-items:center;gap:10px;margin-top:22px;font-size:.88rem;line-height:1.5;color:var(--fg3)}
+.hint svg{flex:none}
+
+/* sections */
+section{padding-block:44px;scroll-margin-top:6px}
+section + section,main > section:first-child{border-top:1px solid var(--line)}
+h2{margin:6px 0 22px;font-family:var(--display);font-weight:900;font-stretch:62.5%;text-transform:uppercase;font-size:2rem;line-height:.98;letter-spacing:-.005em;text-wrap:balance}
+.fonts-ok h2{font-size:clamp(2.5rem,12.5vw,3.6rem);line-height:.9}
+h3{margin:42px 0 12px;font-size:1.22rem;line-height:1.3;font-weight:700;text-wrap:balance;scroll-margin-top:14px}
+h3 .jp{display:block;font-weight:500;color:var(--fg3);font-size:.72em;margin-top:3px}
+h4{margin:0 0 10px;font-family:var(--mono);font-size:.7rem;letter-spacing:.08em;text-transform:uppercase;color:var(--fg3);font-weight:500}
+
+/* confidence marks */
+.c{display:inline-flex;align-items:center;gap:6px;font-family:var(--mono);font-size:.66rem;letter-spacing:.06em;text-transform:uppercase;color:var(--fg2);white-space:nowrap;vertical-align:1px}
+.c::before{content:"";width:9px;height:9px;border-radius:50%;border:1.5px solid currentColor;flex:none}
+.c-s::before{background:currentColor}
+.c-i::before{background:linear-gradient(90deg,currentColor 50%,transparent 50%)}
+.key{display:grid;gap:14px;padding:18px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin-top:28px}
+.key p{font-size:.9rem;line-height:1.55;color:var(--fg2);margin-top:2px}
+
+/* stacked blocks */
+.three{display:grid;gap:22px;margin-top:30px}
+.three > div{border-top:2px solid var(--fg);padding-top:12px}
+.three p{font-size:.94rem;line-height:1.6;color:var(--fg2);margin-top:6px}
+.three b{display:block;font-size:1.1rem}
+.who{border-top:1px solid var(--line);padding:14px 0 16px}
+.who b{font-size:1.05rem}
+.who .jp{color:var(--fg3);font-size:.82rem;margin-left:6px}
+.who .role{display:block;margin-top:2px}
+.who p{font-size:.94rem;line-height:1.6;color:var(--fg2);margin-top:6px}
+.note{font-size:.86rem;color:var(--fg2);line-height:1.6;margin-top:12px}
+
+/* record cards: what the wide tables became */
+.cards{display:grid;gap:10px;margin-top:18px}
+.rc{background:var(--bg2);border:1px solid var(--line);border-left:3px solid var(--fc,var(--fg3));border-radius:10px;padding:14px 14px 13px}
+.rc-h{display:flex;align-items:baseline;justify-content:space-between;gap:6px 12px;flex-wrap:wrap}
+.rc-t{font-size:1.06rem;line-height:1.35;font-weight:700;min-width:0}
+.rc-t.code,.rc-code{font-family:var(--mono);font-weight:500;font-size:.95rem;color:var(--fc,var(--fg))}
+.rc-code a{color:inherit;text-decoration:none}
+.rc-code{flex:none;border:1px solid var(--fc,var(--line));border-radius:6px;padding:1px 8px;margin-right:2px}
+.rc-h.lead{justify-content:flex-start;align-items:flex-start;flex-wrap:nowrap}
+.rc .jp{display:block;color:var(--fg3);font-size:.8rem;font-weight:400;line-height:1.45;margin-top:1px}
+.rc-tag{font-family:var(--mono);font-size:.66rem;letter-spacing:.06em;text-transform:uppercase;color:var(--fg3);white-space:nowrap}
+.rc-b{margin-top:6px;font-size:.96rem;line-height:1.55}
+.rc-l{margin-top:8px;font-size:.92rem;line-height:1.55;color:var(--fg2)}
+.rc-l .lab{margin-right:6px}
+.rc-k{margin-top:11px}
+.rc-k .lab{display:block}
+.rc-k p{font-size:.94rem;line-height:1.58;color:var(--fg2);margin-top:1px}
+.rc-facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(7.6rem,1fr));gap:10px 14px;margin:12px 0 0}
+.rc-facts dt{font-family:var(--mono);font-size:.64rem;letter-spacing:.07em;text-transform:uppercase;color:var(--fg3);line-height:1.4}
+.rc-facts dd{margin:1px 0 0;font-size:.95rem;font-variant-numeric:tabular-nums}
+
+/* figures */
+figure{margin:26px 0 0}
+.fig{border:1px solid var(--line);border-radius:10px;background:var(--bg2);padding:14px 6px;margin-inline:-8px}
+.fig svg{display:block;width:100%;height:auto;max-width:460px;margin-inline:auto}
+figcaption{font-size:.86rem;line-height:1.6;color:var(--fg2);margin-top:10px}
+.fig svg text{font-family:var(--mono);font-size:12px;fill:var(--fg)}
+.fig svg text.dim{fill:var(--fg3)}
+.fig svg text.b{font-weight:500}
+.fig svg text.num{fill:var(--bg);font-weight:500}
+.s-fg{stroke:var(--fg)} .s-dim{stroke:var(--fg3)} .s-ln{stroke:var(--line)} .s-v{stroke:var(--violet)}
+.s-f1{stroke:var(--f1)} .s-f2{stroke:var(--f2)} .s-f3{stroke:var(--f3)} .s-f4{stroke:var(--f4)}
+.fl-no{fill:none} .fl-bg{fill:var(--bg)} .fl-bg2{fill:var(--bg2)} .fl-bg3{fill:var(--bg3)} .fl-fg{fill:var(--fg)} .fl-dim{fill:var(--fg3)} .fl-v{fill:var(--violet)}
+.fl-f1{fill:var(--f1)} .fl-f2{fill:var(--f2)} .fl-f3{fill:var(--f3)} .fl-f4{fill:var(--f4)} .fl-lilith{fill:var(--card-fg)}
+.leg{list-style:none;counter-reset:l;margin:18px 0 0;padding:0;display:grid;gap:14px}
+.leg li{counter-increment:l;display:grid;grid-template-columns:24px minmax(0,1fr);gap:10px;font-size:.94rem;line-height:1.6;color:var(--fg2)}
+.leg li::before{content:counter(l);width:22px;height:22px;border-radius:50%;background:var(--fg);color:var(--bg);font-family:var(--mono);font-size:.7rem;font-weight:500;display:grid;place-items:center;margin-top:3px}
+.leg b{color:var(--fg)}
+
+/* timelines */
+.tl{list-style:none;margin:22px 0 0;padding:0 0 0 7px}
+.tl li{display:block}
+.tl .when{display:block;font-family:var(--mono);font-size:.7rem;text-transform:uppercase;letter-spacing:.06em;color:var(--fg3);line-height:1.5;padding:0 0 2px 20px;border-left:2px solid var(--line)}
+.tl .what{border-left:2px solid var(--line);padding:0 0 22px 20px;position:relative}
+.tl li:last-child .what{padding-bottom:0}
+.tl .what::before{content:"";position:absolute;left:-8px;top:.4em;width:14px;height:14px;border-radius:50%;background:var(--fc,var(--fg3));border:3px solid var(--bg)}
+.tl .what b{display:block;font-size:1.04rem;line-height:1.35}
+.tl .what p{font-size:.94rem;line-height:1.6;color:var(--fg2);margin-top:3px}
+
+/* film title cards */
+.tcard{container-type:inline-size;background:var(--card-bg);color:var(--card-fg);border:1px solid var(--line);border-radius:10px;padding:20px 18px 16px;display:grid;gap:22px;margin-inline:-8px}
+.tc-main{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px;align-items:end}
+.tc-en{font-family:var(--display);font-weight:900;font-stretch:62.5%;text-transform:uppercase;font-size:7.6vw;font-size:8.2cqw;line-height:.9;letter-spacing:-.005em}
+.fonts-ok .tc-en{font-size:10.6vw;font-size:11.6cqw;line-height:.84}
+.tc-en small{display:block;font-size:.46em;line-height:1.2}
+.tc-kanji{font-family:var(--jp);font-weight:800;font-size:27vw;font-size:30cqw;line-height:.8;color:var(--fc)}
+.tc-kanji.kata{font-size:14vw;font-size:15cqw;writing-mode:vertical-rl;line-height:1;letter-spacing:.04em}
+.tc-foot{display:grid;gap:3px;font-family:var(--mono);font-size:.68rem;letter-spacing:.06em;color:#b9b6c2}
+.tc-foot span:first-child{font-family:var(--jp);font-size:.9rem;letter-spacing:.04em;color:#fff}
+.meta{display:grid;grid-template-columns:1fr 1fr;gap:0 18px;margin:6px 0 0;border-bottom:1px solid var(--line)}
+.meta div{padding:12px 0;border-top:1px solid var(--line);min-width:0}
+.meta div:first-child,.meta div:nth-child(2){border-top:0}
+.meta div:last-child:nth-child(odd){grid-column:1 / -1}
+.meta dt{font-family:var(--mono);font-size:.66rem;letter-spacing:.07em;text-transform:uppercase;color:var(--fg3)}
+.meta dd{margin:2px 0 0;font-size:.95rem;line-height:1.45;font-variant-numeric:tabular-nums}
+.lede{font-size:1.2rem;line-height:1.55;margin-top:26px;font-weight:500}
+.beats{list-style:none;padding:0;margin:0;display:grid;gap:18px;counter-reset:b}
+.beats li{counter-increment:b;display:grid;grid-template-columns:1.9rem minmax(0,1fr);gap:4px}
+.beats li::before{content:counter(b,decimal-leading-zero);font-family:var(--mono);font-size:.76rem;color:var(--fc);padding-top:.36em}
+.changed{margin-top:34px;display:grid;gap:28px}
+.changed > div{border-top:2px solid var(--fc);padding-top:12px}
+.changed ul{margin:0;padding-left:1.1em;display:grid;gap:9px;font-size:.94rem;line-height:1.6;color:var(--fg2)}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips a{display:inline-flex;align-items:center;min-height:40px;font-family:var(--mono);font-size:.76rem;letter-spacing:.02em;color:var(--fg);text-decoration:none;border:1px solid var(--line);padding:6px 13px;border-radius:999px;background:var(--bg2)}
+.chips a:active{border-color:var(--fc,var(--violet));background:var(--bg3)}
+
+/* ending */
+.trio{display:grid;gap:20px;margin-top:18px}
+.trio > div{display:grid;grid-template-columns:auto minmax(0,1fr);gap:0 16px;border-top:2px solid var(--fc);padding-top:12px}
+.trio .g{grid-row:1 / span 2;font-family:var(--jp);font-weight:800;font-size:2.3rem;line-height:1.1;color:var(--fc);writing-mode:vertical-rl}
+.trio b{display:block}
+.trio p{font-size:.94rem;line-height:1.6;color:var(--fg2);margin-top:4px}
+.reads > div{border-top:1px solid var(--line);padding:15px 0 17px}
+.reads b{display:block;font-size:1.05rem;line-height:1.35;margin-bottom:3px}
+.reads p{font-size:.94rem;line-height:1.6;color:var(--fg2);margin-top:6px}
+
+/* glossary */
+.gbar{display:grid;gap:12px}
+.fchips{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;margin-inline:-18px;padding:2px 18px;scroll-snap-type:x proximity}
+.fchips::-webkit-scrollbar{display:none}
+.fchips button{flex:none;scroll-snap-align:start;min-height:40px;font-family:var(--mono);font-size:.72rem;letter-spacing:.04em;text-transform:uppercase;color:var(--fg2);background:transparent;border:1px solid var(--line);border-radius:999px;padding:6px 14px;cursor:pointer}
+.fchips button[aria-pressed="true"]{background:var(--fg);color:var(--bg);border-color:var(--fg)}
+.search{font:inherit;font-size:max(16px,1rem);color:var(--fg);background:var(--bg2);border:1px solid var(--line);border-radius:10px;padding:11px 14px;width:100%;min-height:46px;-webkit-appearance:none;appearance:none}
+.search::placeholder{color:var(--fg3)}
+.grow{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.gcount{font-family:var(--mono);font-size:.7rem;color:var(--fg3)}
+.linkbtn{background:none;border:0;padding:8px 0;min-height:40px;font-family:var(--mono);font-size:.72rem;letter-spacing:.04em;text-transform:uppercase;color:var(--violet);cursor:pointer}
+.terms{margin-top:6px;border-bottom:1px solid var(--line)}
+.term{border-top:1px solid var(--line);scroll-margin-top:10px}
+.term > summary{list-style:none;cursor:pointer;display:flex;flex-wrap:wrap;align-items:baseline;gap:0 10px;min-height:54px;padding:13px 30px 13px 0;position:relative}
+.term > summary::-webkit-details-marker{display:none}
+.term > summary::after{content:"";position:absolute;right:6px;top:22px;width:8px;height:8px;border-right:2px solid var(--fg3);border-bottom:2px solid var(--fg3);transform:rotate(45deg);transition:transform .15s}
+.term[open] > summary::after{transform:rotate(-135deg);top:26px}
+.term[open] > summary .tn{color:var(--violet)}
+.tn{font-size:1.04rem;font-weight:700;line-height:1.35}
+.th .jp{color:var(--fg3);font-size:.8rem}
+.term > p,.lk-term > p{font-size:.96rem;line-height:1.62;color:var(--fg2)}
+.term > .tmeta{padding-bottom:16px}
+.tmeta{display:flex;flex-wrap:wrap;gap:6px 14px;margin-top:10px;align-items:center}
+.cat{font-family:var(--mono);font-size:.66rem;letter-spacing:.06em;text-transform:uppercase;color:var(--fg3)}
+
+/* making-of */
+.decode > div{border-top:1px solid var(--line);padding:15px 0 17px}
+.decode .g{font-family:var(--jp);font-weight:800;font-size:1.9rem;line-height:1.25;display:block;overflow-wrap:anywhere}
+.decode .g.lat{font-family:var(--display);font-stretch:62.5%;font-weight:900;text-transform:uppercase;font-size:2rem;line-height:1.1}
+.fonts-ok .decode .g.lat{font-size:2.4rem}
+.decode p{font-size:.94rem;line-height:1.6;color:var(--fg2);margin-top:6px}
+.bars{display:grid;gap:14px;margin-top:18px}
+.bar-row{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:5px 12px;align-items:baseline}
+.bar-row .bl{font-family:var(--mono);font-size:.74rem;color:var(--fg2)}
+.bar-row .bv{font-size:.92rem;font-variant-numeric:tabular-nums;white-space:nowrap}
+.bar-row .bt{grid-column:1 / -1;border-left:1px solid var(--fg3)}
+.bar-row .bf{height:14px;background:var(--violet);border-radius:0 4px 4px 0}
+.src{margin:14px 0 0;padding-left:1.1em;display:grid;gap:10px;font-size:.9rem;line-height:1.55;color:var(--fg2)}
+.src.big{font-size:.98rem;color:var(--fg)}
+.src a{overflow-wrap:anywhere}
+footer{border-top:1px solid var(--line);padding-block:26px 30px}
+footer p{font-size:.8rem;line-height:1.6;color:var(--fg3)}
+
+/* reading progress + bottom bar */
+.prog{position:fixed;top:0;left:0;right:0;height:3px;z-index:21;pointer-events:none}
+.prog i{display:block;height:100%;background:var(--violet);transform-origin:0 50%;transform:scaleX(0)}
+.bar{position:fixed;left:0;right:0;bottom:0;z-index:20;background:var(--bg2);background:color-mix(in srgb,var(--bg2) 90%,transparent);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border-top:1px solid var(--line);padding-bottom:env(safe-area-inset-bottom,0px);transition:transform .22s ease}
+.bar.down{transform:translateY(105%)}
+.bar-in{max-width:680px;margin-inline:auto;height:var(--bar);display:grid;grid-template-columns:minmax(0,1fr) auto auto;padding-left:max(6px,env(safe-area-inset-left,0px));padding-right:max(6px,env(safe-area-inset-right,0px))}
+.bar button{background:none;border:0;cursor:pointer;display:flex;align-items:center;gap:10px;padding:0 12px;min-width:50px;height:100%}
+.bar button:active{background:var(--bg3)}
+.bar-main{text-align:left;min-width:0}
+.bar-main .t{display:grid;min-width:0;line-height:1.25}
+.bar-main .l{font-family:var(--mono);font-size:.6rem;letter-spacing:.08em;text-transform:uppercase;color:var(--fg3)}
+.bar-main .now{font-size:.9rem;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar-btn{font-family:var(--mono);font-size:.68rem;letter-spacing:.06em;text-transform:uppercase;border-left:1px solid var(--line)!important;justify-content:center}
+.bar svg,.hint svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;flex:none}
+
+/* bottom sheets */
+dialog.sheet{position:fixed;inset:auto 0 0 0;margin:0 auto;width:100%;max-width:680px;max-height:84vh;max-height:84dvh;padding:0;border:0;border-top:1px solid var(--line);border-radius:18px 18px 0 0;background:var(--bg2);color:var(--fg);overflow:hidden}
+dialog.sheet[open]{display:flex;flex-direction:column;animation:up .2s ease-out}
+dialog.sheet::backdrop{background:rgba(0,0,0,.58)}
+@keyframes up{from{transform:translateY(34px)}}
+.sh-h{flex:none;display:flex;align-items:center;gap:8px;padding:8px 6px 8px 18px;border-bottom:1px solid var(--line);min-height:56px}
+.sh-t{flex:1;min-width:0;font-family:var(--mono);font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;color:var(--fg3);outline:none}
+.sh-x,.sh-back{flex:none;height:44px;border:0;background:none;cursor:pointer;border-radius:8px}
+.sh-x{width:44px;font-size:1.5rem;line-height:1}
+.sh-back{padding:0 10px 0 0;font-family:var(--mono);font-size:.72rem;letter-spacing:.04em;text-transform:uppercase;color:var(--violet)}
+.sh-x:active,.sh-back:active{background:var(--bg3)}
+.sh-b{flex:1;min-height:0;overflow-y:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;padding:4px 18px calc(18px + env(safe-area-inset-bottom,0px))}
+.toc{list-style:none;margin:0;padding:0}
+.toc a{display:flex;align-items:center;gap:12px;min-height:52px;padding:8px 2px;border-bottom:1px solid var(--line);text-decoration:none;color:var(--fg);line-height:1.3}
+.toc a:active{background:var(--bg3)}
+.toc .k{flex:none;width:2.5rem;text-align:center;font-family:var(--jp);font-weight:800;font-size:1.25rem;line-height:1;color:var(--fc,var(--fg3))}
+.toc .s{display:block;font-size:.8rem;color:var(--fg3);margin-top:1px}
+.toc a[aria-current="true"] b{color:var(--violet)}
+.toc .sub a{min-height:44px;padding-left:calc(2.5rem + 14px);font-size:.92rem;color:var(--fg2)}
+.set{display:grid;gap:14px;padding:18px 0 4px}
+.set-row{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.seg{display:flex;border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.seg button{min-width:52px;min-height:42px;padding:0 12px;border:0;border-left:1px solid var(--line);background:none;cursor:pointer;font-size:.9rem}
+.seg button:first-child{border-left:0}
+.seg button[aria-pressed="true"]{background:var(--fg);color:var(--bg)}
+.lk-search{position:sticky;top:-4px;z-index:1;background:var(--bg2);padding:12px 0 10px}
+.lk-list{list-style:none;margin:0;padding:0}
+.lk-list button{display:flex;flex-wrap:wrap;align-items:baseline;gap:0 10px;width:100%;min-height:50px;padding:9px 2px;text-align:left;background:none;border:0;border-bottom:1px solid var(--line);cursor:pointer}
+.lk-list button:active{background:var(--bg3)}
+.lk-list .jp{color:var(--fg3);font-size:.8rem}
+.lk-term{padding-top:16px}
+.lk-term .th{display:flex;flex-wrap:wrap;align-items:baseline;gap:0 10px;margin-bottom:8px}
+.lk-term .tn{font-size:1.3rem}
+.btn{display:flex;align-items:center;justify-content:center;min-height:48px;margin-top:20px;border:1px solid var(--line);border-radius:10px;text-decoration:none;color:var(--fg);font-family:var(--mono);font-size:.74rem;letter-spacing:.06em;text-transform:uppercase}
+.btn:active{background:var(--bg3)}
+
+@media (min-width:560px){
+  .strip{grid-template-columns:repeat(4,1fr)}
+  .fig,.tcard{margin-inline:0}
+  .tc-en{font-size:3rem}.fonts-ok .tc-en{font-size:4.2rem}
+  .tc-kanji{font-size:11rem}.tc-kanji.kata{font-size:5.4rem}
+}
+@media (prefers-reduced-motion:reduce){
+  dialog.sheet[open]{animation:none}
+  .bar,.term > summary::after{transition:none}
+}
+@media print{.bar,.prog,dialog{display:none!important}body{padding-bottom:0}}
+</style>
+</head>
+<body>
+<div class="prog" aria-hidden="true"><i id="prog"></i></div>
+
+<header class="hero">
+  <div class="wrap">
+    <p class="lab"><span lang="ja">ヱヴァンゲリヲン新劇場版</span> · 2007–2021 · a viewer's guide</p>
+    <div class="hero-card">
+      <h1><span>Rebuild</span><span class="of">of</span><span>Evangelion</span></h1>
+      <div class="hero-jp" lang="ja" aria-hidden="true">新劇場版</div>
+    </div>
+    <p class="dek">Four films, fourteen years in the making, and one of the most deliberately cryptic stories in animation. This guide covers what happens, what the strange words mean, and how the films got made.</p>
+    <nav class="strip" aria-label="The four films">
+      <a class="f1" href="#film-1"><span class="k" lang="ja">序</span><span class="n">1.0 · 2007</span></a>
+      <a class="f2" href="#film-2"><span class="k" lang="ja">破</span><span class="n">2.0 · 2009</span></a>
+      <a class="f3" href="#film-3"><span class="k">Q</span><span class="n">3.0 · 2012</span></a>
+      <a class="f4" href="#film-4"><span class="k" lang="ja">シン</span><span class="n">3.0+1.0 · 2021</span></a>
+    </nav>
+    <p class="hint"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg><span>Tap any <a href="#g-angel">dotted-underlined term</a> for a plain explanation. The bar at the bottom has the contents and a term look-up.</span></p>
+  </div>
+</header>
+
+<main>
+<!-- ================= PREMISE ================= -->
+<section id="premise">
+  <div class="wrap">
+    <p class="lab"><span lang="ja">あらすじ</span> · Start here</p>
+    <h2>The story in one minute</h2>
+    <div class="prose">
+      <p>Fifteen years before the story opens, a catastrophe called the Second Impact killed about half of humanity and turned the oceans red. Now giant beings called <a href="#g-angel">Angels</a> are attacking a fortress city in Japan, Tokyo-3. The only weapons that can stop them are the Evangelions: towering living machines that only certain fourteen-year-olds can pilot.</p>
+      <p>Shinji Ikari is one of those children. His father Gendo, who abandoned him years ago, runs NERV, the agency that builds the Evas. Gendo summons him for one reason: to pilot. Shinji is frightened, lonely, and desperate to hear that he matters to someone.</p>
+      <p>That is the surface. Underneath, the people running the war want something other than survival. They are steering events toward a planned apocalypse, the <a href="#g-instrumentality">Human Instrumentality Project</a>, and Shinji's choices end up deciding whose version of the end the world gets.</p>
+    </div>
+
+    <div class="three">
+      <div><span class="lab">Layer 1 · what you watch</span><b>The war</b><p>Angels attack, Evas fight back. Spectacular, and mostly a delivery system for the other two layers.</p></div>
+      <div><span class="lab">Layer 2 · what it claims to be about</span><b>The conspiracy</b><p>SEELE, Gendo, clones, spears and Impacts. Dense, half-explained, and where most of the confusing vocabulary lives.</p></div>
+      <div><span class="lab">Layer 3 · what it is about</span><b>The people</b><p>A boy and his father. Whether to stay close to other people when closeness hurts. When the lore gets thick, follow this layer: nearly every mystery exists to push a character into a choice.</p></div>
+    </div>
+
+    <div class="key" aria-label="How sure each claim is">
+      <div><span class="c c-s">On screen</span><p>Said or shown in the films themselves.</p></div>
+      <div><span class="c c-i">Implied</span><p>Strongly suggested, never spelled out. The films explain far less than they show.</p></div>
+      <div><span class="c c-t">Fan reading</span><p>A popular interpretation the films don't confirm. Treat it as one way to read things.</p></div>
+    </div>
+    <p class="note">This page describes all four films in full, endings included. Where it fills a gap the films leave open, it uses the marks above.</p>
+
+    <h3>Who's who</h3>
+    <div class="cast">
+      <div class="who"><b>Shinji Ikari</b><span class="jp" lang="ja">碇シンジ</span><span class="lab role">Pilot, Unit-01</span><p>Fourteen, abandoned by his father, and willing to pilot mainly because it's the one thing anyone praises him for.</p></div>
+      <div class="who"><b>Rei Ayanami</b><span class="jp" lang="ja">綾波レイ</span><span class="lab role">Pilot, Unit-00</span><p>Quiet, self-effacing, attached to Gendo. She is a clone grown partly from Shinji's mother, and there is more than one of her.</p></div>
+      <div class="who"><b>Asuka Shikinami Langley</b><span class="jp" lang="ja">式波・アスカ・ラングレー</span><span class="lab role">Pilot, Unit-02</span><p>A prodigy who trusts no one and needs to be the best. Her surname was Soryu in the original series; the change signals a different character with a different past.</p></div>
+      <div class="who"><b>Mari Illustrious Makinami</b><span class="jp" lang="ja">真希波・マリ・イラストリアス</span><span class="lab role">Pilot, Units 05 and 08</span><p>New to these films. Cheerful, sings while she fights, and seems to know far more than she lets on.</p></div>
+      <div class="who"><b>Kaworu Nagisa</b><span class="jp" lang="ja">渚カヲル</span><span class="lab role">The boy from the Moon</span><p>An Angel in human form who talks as if he has met Shinji before. His only stated goal is Shinji's happiness.</p></div>
+      <div class="who"><b>Misato Katsuragi</b><span class="jp" lang="ja">葛城ミサト</span><span class="lab role">NERV operations chief, later WILLE captain</span><p>Shinji's guardian and commander. She survived the Second Impact as a child because her father gave his life for her.</p></div>
+      <div class="who"><b>Gendo Ikari</b><span class="jp" lang="ja">碇ゲンドウ</span><span class="lab role">NERV commander</span><p>Shinji's father. Cold, calculating, and working toward a private goal that even his backers don't know about.</p></div>
+      <div class="who"><b>Kozo Fuyutsuki</b><span class="jp" lang="ja">冬月コウゾウ</span><span class="lab role">NERV deputy commander</span><p>Gendo's former professor and only confidant. He knew Shinji's mother, Yui, and stays loyal to the end.</p></div>
+      <div class="who"><b>Ritsuko Akagi</b><span class="jp" lang="ja">赤木リツコ</span><span class="lab role">Chief scientist, later WILLE vice-captain</span><p>The person who explains the technobabble, and the one who usually realises first how bad things are.</p></div>
+      <div class="who"><b>Ryoji Kaji</b><span class="jp" lang="ja">加持リョウジ</span><span class="lab role">Agent, Misato's former lover</span><p>Plays several sides at once. Cares more about the living world, its sea life and its soil, than anyone else in the cast.</p></div>
+    </div>
+
+    <h3>The four films at a glance</h3>
+    <div class="cards">
+      <div class="rc f1"><div class="rc-h lead"><span class="rc-code"><a href="#film-1">1.0</a></span><div class="rc-t"><b>You Are (Not) Alone</b><span class="jp" lang="ja">ヱヴァンゲリヲン新劇場版：序</span></div></div><dl class="rc-facts"><div><dt>Released in Japan</dt><dd>1 Sep 2007</dd></div><div><dt>Runtime</dt><dd>98 min</dd></div><div><dt>Japan box office</dt><dd>¥2.0 bn</dd></div></dl><div class="rc-k"><span class="lab">Relation to the 1995 series</span><p>Retells episodes 1–6</p></div></div>
+      <div class="rc f2"><div class="rc-h lead"><span class="rc-code"><a href="#film-2">2.0</a></span><div class="rc-t"><b>You Can (Not) Advance</b><span class="jp" lang="ja">ヱヴァンゲリヲン新劇場版：破</span></div></div><dl class="rc-facts"><div><dt>Released in Japan</dt><dd>27 Jun 2009</dd></div><div><dt>Runtime</dt><dd>108 min</dd></div><div><dt>Japan box office</dt><dd>¥4.0 bn</dd></div></dl><div class="rc-k"><span class="lab">Relation to the 1995 series</span><p>Reworks episodes 8–19 with new characters and a new ending</p></div></div>
+      <div class="rc f3"><div class="rc-h lead"><span class="rc-code"><a href="#film-3">3.0</a></span><div class="rc-t"><b>You Can (Not) Redo</b><span class="jp" lang="ja">ヱヴァンゲリヲン新劇場版：Q</span></div></div><dl class="rc-facts"><div><dt>Released in Japan</dt><dd>17 Nov 2012</dd></div><div><dt>Runtime</dt><dd>95–96 min</dd></div><div><dt>Japan box office</dt><dd>¥5.3 bn</dd></div></dl><div class="rc-k"><span class="lab">Relation to the 1995 series</span><p>A new story set fourteen years later</p></div></div>
+      <div class="rc f4"><div class="rc-h lead"><span class="rc-code"><a href="#film-4">3.0+1.0</a></span><div class="rc-t"><b>Thrice Upon a Time</b><span class="jp" lang="ja">シン・エヴァンゲリオン劇場版:||</span></div></div><dl class="rc-facts"><div><dt>Released in Japan</dt><dd>8 Mar 2021</dd></div><div><dt>Runtime</dt><dd>155 min</dd></div><div><dt>Japan box office</dt><dd>¥10.28 bn</dd></div></dl><div class="rc-k"><span class="lab">Relation to the 1995 series</span><p>A new story and a new, final ending</p></div></div>
+      </div>
+
+    <figure>
+      <div class="fig">
+        <svg viewBox="0 0 350 580" role="img" aria-label="The first film follows the original series closely, the second drifts away from it, and the last two leave it entirely while echoing its final episodes.">
+          <text x="58" y="22" text-anchor="middle" class="dim">ORIGINAL</text>
+          <text x="58" y="37" text-anchor="middle" class="dim">1995–97</text>
+          <text x="104" y="22" class="dim">REBUILD</text>
+          <text x="104" y="37" class="dim">2007–21</text>
+
+          <line x1="58" y1="60" x2="58" y2="460" class="s-fg" stroke-width="2"/>
+          <g class="s-fg" stroke-width="1.5"><line x1="51" y1="60" x2="65" y2="60"/><line x1="51" y1="140" x2="65" y2="140"/><line x1="51" y1="172" x2="65" y2="172"/><line x1="51" y1="348" x2="65" y2="348"/><line x1="51" y1="428" x2="65" y2="428"/><line x1="51" y1="460" x2="65" y2="460"/></g>
+          <text x="44" y="64" text-anchor="end" class="dim">ep 1</text><text x="44" y="144" text-anchor="end" class="dim">6</text><text x="44" y="176" text-anchor="end" class="dim">8</text><text x="44" y="352" text-anchor="end" class="dim">19</text><text x="44" y="432" text-anchor="end" class="dim">24</text><text x="44" y="464" text-anchor="end" class="dim">26</text>
+          <line x1="58" y1="460" x2="58" y2="496" class="s-dim" stroke-width="1.5" stroke-dasharray="3 4"/>
+          <rect x="14" y="496" width="88" height="26" rx="2" class="fl-no s-fg" stroke-width="1.5"/>
+          <text x="58" y="513" text-anchor="middle">END OF EVA</text>
+          <text x="58" y="540" text-anchor="middle" class="dim">1997 film</text>
+
+          <line x1="66" y1="428" x2="242" y2="428" class="s-dim" stroke-width="1.5" stroke-dasharray="3 4"/>
+          <text x="76" y="420" class="dim">echoes ep 24</text>
+          <line x1="102" y1="509" x2="242" y2="509" class="s-dim" stroke-width="1.5" stroke-dasharray="3 4"/>
+          <text x="112" y="528" class="dim">answers both</text>
+          <text x="112" y="543" class="dim">endings</text>
+
+          <line x1="112" y1="60" x2="112" y2="140" class="s-f1" stroke-width="5" stroke-linecap="round"/>
+          <line x1="112" y1="140" x2="112" y2="172" class="s-dim" stroke-width="1.5" stroke-dasharray="3 4"/>
+          <path d="M112 172 C 112 240, 140 290, 168 348" class="fl-no s-f2" stroke-width="5" stroke-linecap="round"/>
+          <line x1="168" y1="348" x2="250" y2="348" class="s-dim" stroke-width="1.5" stroke-dasharray="3 4"/>
+          <text x="240" y="366" text-anchor="end" class="dim">14-year jump</text>
+          <line x1="250" y1="348" x2="250" y2="452" class="s-f3" stroke-width="5" stroke-linecap="round"/>
+          <line x1="250" y1="452" x2="250" y2="560" class="s-f4" stroke-width="5" stroke-linecap="round"/>
+          <circle cx="250" cy="560" r="7" class="fl-f4"/>
+
+          <text x="126" y="92" class="b">1.0</text><text x="126" y="108" class="dim">retells eps 1–6</text>
+          <text x="158" y="230" class="b">2.0</text><text x="158" y="246" class="dim">remixes eps 8–19,</text><text x="158" y="262" class="dim">then breaks away</text>
+          <text x="264" y="392" class="b">3.0</text><text x="264" y="408" class="dim">all new</text>
+          <text x="264" y="478" class="b">3.0+1.0</text><text x="264" y="494" class="dim">all new,</text><text x="264" y="510" class="dim">new ending</text>
+        </svg>
+      </div>
+      <figcaption>How far each film strays from the original. The gap between the two lines is the point: Rebuild starts as a remake and ends as something else. Kaworu's arc in 3.0 mirrors episode 24, and the final film is an answer to both of the original's endings (TV episodes 25–26 and the 1997 film <i>The End of Evangelion</i>).</figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- ================= WORLD ================= -->
+<section id="world">
+  <div class="wrap">
+    <p class="lab"><span lang="ja">世界観</span> · Setting</p>
+    <h2>The world in six ideas</h2>
+    <div class="prose"><p>Almost everything confusing in these films comes back to six things. Get these and the rest is detail.</p></div>
+
+    <h3 id="w-second">1. The world already ended once <span class="jp" lang="ja">セカンドインパクト</span></h3>
+    <div class="prose">
+      <p>Fifteen years before the first film, something happened at the South Pole that wiped out roughly half of humanity. A flashback in 2.0 shows what it looked like: four winged giants of light, the <a href="#g-adams">Adams</a>, standing over Antarctica while a young Misato is sealed into an escape capsule by her dying father. <span class="c c-s">On screen</span></p>
+      <p>What the Adams are, and who woke them, is never fully explained. <span class="c c-i">Implied</span> What matters is the legacy. The seas are red and dead, ocean life survives only in a research aquarium the children visit in 2.0, and everyone over twenty remembers the end of the world.</p>
+    </div>
+    <ol class="tl">
+      <li><span class="when">15 years before</span><div class="what"><b>Second Impact</b><p>Antarctica. Half of humanity dies. The seas turn red.</p></div></li>
+      <li class="f1"><span class="when">Film 1.0</span><div class="what"><b>The Angels return</b><p>Three attack Tokyo-3 in quick succession. Shinji starts piloting.</p></div></li>
+      <li class="f2"><span class="when">Film 2.0</span><div class="what"><b>Near Third Impact</b><p>Four more Angels. To save Rei, Shinji pushes Unit-01 past its limits and nearly ends the world. A spear from the Moon stops it.</p></div></li>
+      <li><span class="when">Off-screen</span><div class="what"><b>Third Impact</b><p>Happens anyway, between films. The land turns red and most of humanity is lost. NERV's staff revolt and form WILLE.</p></div></li>
+      <li class="f3"><span class="when">Film 3.0 · 14 years later</span><div class="what"><b>Fourth Impact begins</b><p>Shinji wakes into the ruins, is tricked into starting another Impact, and watches Kaworu die stopping it.</p></div></li>
+      <li class="f4"><span class="when">Film 3.0+1.0</span><div class="what"><b>The last Impact, and a new world</b><p>Gendo finishes his plan in Antarctica. Shinji confronts him and rewrites the world into one that never needed Evangelions.</p></div></li>
+    </ol>
+    <p class="note" id="year-note">The 1995 series is set in 2015. The films never put a year on screen.</p>
+
+    <h3 id="w-angels">2. Angels <span class="jp" lang="ja">使徒</span></h3>
+    <div class="prose">
+      <p>Giant, completely alien beings that arrive one at a time and head for NERV headquarters. The Japanese word, <i>shito</i>, means "apostle"; "Angel" is the creators' own English rendering. Each has a red <b>core</b> (destroy it and the Angel dies) and an <a href="#g-atfield">A.T. Field</a>, a barrier that shrugs off ordinary weapons. NERV's sensors identify them by a reading called Pattern Blue. When one dies it bursts into a cross of light and a flood of red fluid.</p>
+      <p>In these films Angels have numbers, not names. The names fans use (Sachiel, Ramiel, Zeruel) belong to the 1995 series and are never spoken here. The numbering also runs one ahead of the series, because Rebuild inserts a new 3rd Angel, and it ends at thirteen where the series had seventeen.</p>
+    </div>
+    <div class="cards" id="angel-table">
+      <div class="rc f3"><div class="rc-h"><div class="rc-t code">1st</div><span class="rc-tag">revealed in 3.0</span></div><p class="rc-b">Kaworu Nagisa, in human form</p><p class="rc-l"><span class="lab">How it ends</span>"Cast down" to become the 13th</p><p class="rc-l"><span class="lab">1995 counterpart</span>Tabris (was the 17th)</p></div>
+      <div class="rc f1"><div class="rc-h"><div class="rc-t code">2nd</div><span class="rc-tag">Film 1.0</span></div><p class="rc-b"><b>Lilith</b>, the crucified white giant under NERV</p><p class="rc-l"><span class="lab">How it ends</span>A headless corpse by 3.0</p><p class="rc-l"><span class="lab">1995 counterpart</span>Lilith</p></div>
+      <div class="rc f2"><div class="rc-h"><div class="rc-t code">3rd</div><span class="rc-tag">Film 2.0, opening</span></div><p class="rc-b">A skeletal, long-necked creature held at an Arctic base</p><p class="rc-l"><span class="lab">How it ends</span>Killed by Mari in Unit-05</p><p class="rc-l"><span class="lab">1995 counterpart</span>New</p></div>
+      <div class="rc f1"><div class="rc-h"><div class="rc-t code">4th</div><span class="rc-tag">Film 1.0</span></div><p class="rc-b">The first to attack Tokyo-3</p><p class="rc-l"><span class="lab">How it ends</span>Torn apart by a berserk Unit-01</p><p class="rc-l"><span class="lab">1995 counterpart</span>Sachiel</p></div>
+      <div class="rc f1"><div class="rc-h"><div class="rc-t code">5th</div><span class="rc-tag">Film 1.0</span></div><p class="rc-b">Hovering body with energy whips</p><p class="rc-l"><span class="lab">How it ends</span>Shinji's knife charge</p><p class="rc-l"><span class="lab">1995 counterpart</span>Shamshel</p></div>
+      <div class="rc f1"><div class="rc-h"><div class="rc-t code">6th</div><span class="rc-tag">Film 1.0</span></div><p class="rc-b">A shape-shifting blue octahedron</p><p class="rc-l"><span class="lab">How it ends</span>Operation Yashima's sniper shot</p><p class="rc-l"><span class="lab">1995 counterpart</span>Ramiel</p></div>
+      <div class="rc f2"><div class="rc-h"><div class="rc-t code">7th</div><span class="rc-tag">Film 2.0</span></div><p class="rc-b">A stilt-legged giant striding across the sea</p><p class="rc-l"><span class="lab">How it ends</span>Asuka's debut in Unit-02</p><p class="rc-l"><span class="lab">1995 counterpart</span>New</p></div>
+      <div class="rc f2"><div class="rc-h"><div class="rc-t code">8th</div><span class="rc-tag">Film 2.0</span></div><p class="rc-b">Falls from orbit as a living bomb</p><p class="rc-l"><span class="lab">How it ends</span>Caught by all three Evas together</p><p class="rc-l"><span class="lab">1995 counterpart</span>Sahaquiel</p></div>
+      <div class="rc f2"><div class="rc-h"><div class="rc-t code">9th</div><span class="rc-tag">Film 2.0</span></div><p class="rc-b">A parasite that takes over Unit-03, with Asuka inside</p><p class="rc-l"><span class="lab">How it ends</span>Unit-01 on autopilot destroys it</p><p class="rc-l"><span class="lab">1995 counterpart</span>Bardiel</p></div>
+      <div class="rc f2"><div class="rc-h"><div class="rc-t code">10th</div><span class="rc-tag">Film 2.0</span></div><p class="rc-b">The strongest. Breaks into the Geofront and absorbs Rei</p><p class="rc-l"><span class="lab">How it ends</span>The awakened Unit-01</p><p class="rc-l"><span class="lab">1995 counterpart</span>Zeruel</p></div>
+      <div class="rc"><div class="rc-h"><div class="rc-t code">11th</div><span class="rc-tag">—</span></div><p class="rc-b">Never shown</p><p class="rc-l"><span class="lab">How it ends</span>Unknown</p><p class="rc-l"><span class="lab">1995 counterpart</span>—</p></div>
+      <div class="rc f3"><div class="rc-h"><div class="rc-t code">12th</div><span class="rc-tag">Film 3.0</span></div><p class="rc-b">Hidden inside Mark.06, which is fused to Lilith's corpse. Mari calls it the last one.</p><p class="rc-l"><span class="lab">How it ends</span>Compressed and absorbed by Unit-13</p><p class="rc-l"><span class="lab">1995 counterpart</span>New</p></div>
+      <div class="rc f3"><div class="rc-h"><div class="rc-t code">13th</div><span class="rc-tag">Film 3.0</span></div><p class="rc-b">Kaworu again, demoted so he can serve as a trigger</p><p class="rc-l"><span class="lab">How it ends</span>Dies to halt the Fourth Impact</p><p class="rc-l"><span class="lab">1995 counterpart</span>—</p></div>
+      </div>
+
+    <h3 id="w-eva">3. Evangelions <span class="jp" lang="ja">人造人間エヴァンゲリオン</span></h3>
+    <div class="prose">
+      <p>An Eva is not a robot. Its official designation is "artificial human": under the armour there is flesh, and the armour is partly there to hold it back. A child pilots it by merging nervous systems with it, which is why the pilots scream when their Eva is hurt.</p>
+    </div>
+    <figure>
+      <div class="fig">
+        <svg viewBox="0 32 350 262" role="img" aria-label="An Evangelion with its entry plug, core and power cable, projecting an A.T. Field against the A.T. Field of an Angel.">
+          <line x1="8" y1="259" x2="342" y2="259" class="s-ln" stroke-width="1.5"/>
+          <g transform="translate(-22 14) scale(.72)">
+            <path d="M150 180 C 90 190, 62 270, 62 332" class="fl-no s-v" stroke-width="4"/>
+            <rect x="50" y="332" width="24" height="8" class="fl-v"/>
+            <g class="s-fg" stroke-linecap="round">
+              <line x1="160" y1="232" x2="146" y2="334" stroke-width="12"/><line x1="180" y1="232" x2="196" y2="334" stroke-width="12"/>
+              <line x1="126" y1="134" x2="110" y2="236" stroke-width="9"/><line x1="214" y1="134" x2="232" y2="236" stroke-width="9"/>
+            </g>
+            <rect x="-6" y="-26" width="12" height="52" rx="6" transform="translate(198 82) rotate(24)" class="fl-f2"/>
+            <g class="fl-bg2 s-fg" stroke-width="2.6" stroke-linejoin="round">
+              <rect x="118" y="84" width="14" height="46"/><rect x="208" y="84" width="14" height="46"/>
+              <polygon points="134,128 206,128 186,236 154,236"/>
+              <polygon points="158,96 182,96 190,122 150,122"/>
+            </g>
+            <circle cx="170" cy="162" r="10" class="fl-f3"/>
+          </g>
+          <g class="fl-no s-f2" stroke-width="2">
+            <polygon points="200,156.6 190.6,166 177.4,166 168,156.6 168,143.4 177.4,134 190.6,134 200,143.4"/>
+            <polygon points="211,161.2 195.2,177 172.8,177 157,161.2 157,138.8 172.8,123 195.2,123 211,138.8" opacity=".7"/>
+            <polygon points="222,165.7 199.7,188 168.3,188 146,165.7 146,134.3 168.3,112 199.7,112 222,134.3" opacity=".4"/>
+          </g>
+          <g class="fl-no s-f1" stroke-width="2">
+            <polygon points="250,156.6 240.6,166 227.4,166 218,156.6 218,143.4 227.4,134 240.6,134 250,143.4"/>
+            <polygon points="261,161.2 245.2,177 222.8,177 207,161.2 207,138.8 222.8,123 245.2,123 261,138.8" opacity=".6"/>
+          </g>
+          <polygon points="302,88 334,150 302,212 270,150" class="fl-bg2 s-f1" stroke-width="2" stroke-linejoin="round"/>
+          <polyline points="270,150 302,162 334,150" class="fl-no s-f1" stroke-width="1.5"/>
+          <line x1="302" y1="88" x2="302" y2="212" class="s-f1" stroke-width="1.5"/>
+          <circle cx="302" cy="132" r="6.5" class="fl-f3"/>
+          <text x="100" y="280" text-anchor="middle" class="dim">EVANGELION</text>
+          <text x="302" y="236" text-anchor="middle" class="dim">ANGEL</text>
+          <g class="s-dim" stroke-width="1">
+            <line x1="142" y1="57" x2="127" y2="68"/><line x1="50" y1="120" x2="93" y2="129"/><line x1="24" y1="169" x2="34" y2="181"/>
+            <line x1="184" y1="102" x2="184" y2="111"/><line x1="234" y1="114" x2="234" y2="122"/><line x1="324" y1="111" x2="308" y2="128"/>
+          </g>
+          <g><circle cx="150" cy="50" r="10.5" class="fl-fg"/><text x="150" y="54.5" text-anchor="middle" class="num">1</text></g>
+          <g><circle cx="40" cy="118" r="10.5" class="fl-fg"/><text x="40" y="122.5" text-anchor="middle" class="num">2</text></g>
+          <g><circle cx="18" cy="160" r="10.5" class="fl-fg"/><text x="18" y="164.5" text-anchor="middle" class="num">3</text></g>
+          <g><circle cx="184" cy="92" r="10.5" class="fl-fg"/><text x="184" y="96.5" text-anchor="middle" class="num">4</text></g>
+          <g><circle cx="234" cy="104" r="10.5" class="fl-fg"/><text x="234" y="108.5" text-anchor="middle" class="num">5</text></g>
+          <g><circle cx="332" cy="104" r="10.5" class="fl-fg"/><text x="332" y="108.5" text-anchor="middle" class="num">6</text></g>
+        </svg>
+      </div>
+      <ol class="leg">
+        <li><div><b>Entry plug.</b> The cockpit: a capsule slotted into the Eva's spine and flooded with <b>LCL</b>, an amber liquid the pilot breathes. The <b>sync ratio</b> measures how completely pilot and Eva have merged. Higher means better control and more shared pain.</div></li>
+        <li><div><b>Core.</b> The red sphere in the chest. The films imply what the original series states outright: a human soul lives inside. Unit-01's holds Shinji's mother, Yui, which 3.0 confirms.</div></li>
+        <li><div><b>Umbilical cable.</b> Evas run on mains power. Cut the cable and the internal battery lasts about five minutes.</div></li>
+        <li><div><b>The Eva's A.T. Field.</b> Its main job in a fight is to get close and cancel the Angel's barrier with its own.</div></li>
+        <li><div><b>The Angel's A.T. Field.</b> Why tanks and missiles do nothing. The later films make the metaphor literal: an A.T. Field is the wall around a self, the thing that keeps one person separate from another.</div></li>
+        <li><div><b>The Angel's core.</b> The only way to kill one.</div></li>
+      </ol>
+    </figure>
+    <div class="prose" style="margin-top:24px">
+      <p>Three failure modes drive the plot. The <a href="#g-dummy">Dummy System</a> lets NERV fight with an Eva whether or not the pilot agrees. <a href="#g-beast">Beast mode</a> removes the limiters and turns the Eva feral. And an <a href="#g-awakening">awakening</a> is the Eva shedding its restraints entirely and becoming something close to a god, which is how Impacts start.</p>
+    </div>
+
+    <h3 id="w-under">4. What is buried under Tokyo-3 <span class="jp" lang="ja">リリス</span></h3>
+    <div class="prose">
+      <p>Tokyo-3 is bait. Its towers retract underground during attacks, and beneath them is the Geofront, an enormous cavern holding NERV headquarters. At the very bottom hangs <a href="#g-lilith">Lilith</a>: a white giant nailed to a cross.</p>
+      <p>In 1.0 Misato takes Shinji down to see her and tells him the stakes. If an Angel reaches Lilith, the Third Impact happens and everyone dies. <span class="c c-s">On screen</span> In the original series the pilots don't learn this until very late. Telling Shinji early is one of the first real changes Rebuild makes: this Shinji fights knowing what he is protecting.</p>
+    </div>
+    <figure>
+      <div class="fig">
+        <svg viewBox="0 0 350 462" role="img" aria-label="Cross-section: Tokyo-3 on the surface, armour layers, the Geofront cavern with NERV headquarters, the Central Dogma shaft, and Lilith crucified in Terminal Dogma at the bottom. An Angel's path leads from the surface to Lilith.">
+          <defs><marker id="ah3" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" class="fl-f3"/></marker></defs>
+          <line x1="10.4" y1="79.6" x2="223.2" y2="79.6" class="s-fg" stroke-width="2"/>
+          <g class="fl-no s-fg" stroke-width="1.3"><rect x="49.6" y="46.0" width="9.0" height="33.6"/><rect x="60.8" y="32.6" width="7.8" height="47.0"/><rect x="72.0" y="54.4" width="11.2" height="25.2"/><rect x="91.0" y="39.3" width="9.0" height="40.3"/><rect x="102.2" y="24.2" width="11.2" height="55.4"/><rect x="116.8" y="47.7" width="7.8" height="31.9"/><rect x="138.1" y="41.0" width="10.1" height="38.6"/><rect x="151.5" y="56.1" width="7.8" height="23.5"/><rect x="170.6" y="34.2" width="11.2" height="45.4"/></g>
+          <g class="s-dim" stroke-width="1.5"><line x1="21.6" y1="88.0" x2="212.0" y2="88.0"/><line x1="21.6" y1="94.7" x2="212.0" y2="94.7"/><line x1="21.6" y1="101.4" x2="212.0" y2="101.4"/></g>
+          <path d="M27.2 256.0 A89.6 142.8 0 0 1 206.4 256.0 Z" class="fl-bg3 s-fg" stroke-width="2"/>
+          <g class="fl-no s-dim" stroke-width="1.2"><rect x="92.2" y="119.1" width="4.5" height="18.5"/><rect x="102.2" y="115.7" width="4.5" height="25.2"/><rect x="114.6" y="114.0" width="4.5" height="16.8"/><rect x="125.8" y="115.7" width="4.5" height="23.5"/><rect x="135.8" y="118.2" width="4.5" height="15.1"/></g>
+          <ellipse cx="162.7" cy="251.0" rx="23.5" ry="3.4" class="fl-f1"/>
+          <polygon points="98.9,256.0 116.8,212.3 134.7,256.0" class="fl-bg2 s-v" stroke-width="2" stroke-linejoin="round"/>
+          <rect x="112.3" y="256.0" width="9.0" height="109.2" class="fl-bg3 s-fg" stroke-width="1.5"/>
+          <rect x="72.0" y="365.2" width="89.6" height="70.6" rx="3" class="fl-bg3 s-fg" stroke-width="2"/>
+          <rect x="72.6" y="419.0" width="88.5" height="16.0" class="fl-f2" opacity=".45"/>
+          <g class="s-f3" stroke-width="4" stroke-linecap="round"><line x1="116.8" y1="373.6" x2="116.8" y2="424.0"/><line x1="100.0" y1="388.7" x2="133.6" y2="388.7"/></g>
+          <g class="fl-lilith s-fg" stroke-width="1.2" stroke-linejoin="round">
+            <rect x="102.8" y="386.0" width="28" height="5.4" rx="2.7"/>
+            <polygon points="113.2,388.7 120.39999999999999,388.7 119.39999999999999,412.7 114.2,412.7"/>
+            <circle cx="116.8" cy="380.3" r="5.2"/>
+          </g>
+          <polygon points="24,30 34,44 24,58 14,44" class="fl-bg2 s-f1" stroke-width="2" stroke-linejoin="round"/>
+          <text x="8" y="21">ANGEL</text>
+          <line x1="28" y1="58" x2="107.8" y2="373.6" class="s-f3" stroke-width="2" stroke-dasharray="5 5" marker-end="url(#ah3)"/>
+          <text x="116.8" y="454" text-anchor="middle">contact = Third Impact</text>
+          <g class="s-dim" stroke-width="1"><line x1="184" y1="46" x2="232" y2="46"/><line x1="219" y1="94.7" x2="232" y2="94.7"/><line x1="180" y1="166" x2="232" y2="166"/><line x1="126" y1="230" x2="232" y2="230"/><line x1="123" y1="306" x2="232" y2="306"/><line x1="163" y1="381" x2="232" y2="381"/></g>
+          <text x="238" y="50" class="b">TOKYO-3</text><text x="238" y="65" class="dim">decoy city,</text><text x="238" y="80" class="dim">towers retract</text><text x="238" y="99" class="b">ARMOUR LAYERS</text><text x="238" y="170" class="b">GEOFRONT</text><text x="238" y="185" class="dim">vast buried</text><text x="238" y="200" class="dim">cavern</text><text x="238" y="234" class="b">NERV HQ</text><text x="238" y="249" class="dim">the pyramid</text><text x="238" y="310" class="b">CENTRAL DOGMA</text><text x="238" y="325" class="dim">the shaft down</text><text x="238" y="385" class="b">TERMINAL DOGMA</text><text x="238" y="400" class="dim">Lilith, the 2nd</text><text x="238" y="415" class="dim">Angel, on a</text><text x="238" y="430" class="dim">cross above a</text><text x="238" y="445" class="dim">lake of LCL</text>
+        </svg>
+      </div>
+      <figcaption>Everything in films 1.0 and 2.0 is a defence of the bottom of this drawing. In 3.0 Shinji and Kaworu ride down the same shaft through the ruins to pull the spears out of Lilith's corpse.</figcaption>
+    </figure>
+
+    <h3 id="w-factions">5. Who wants what</h3>
+    <div class="cards">
+      <div class="rc"><div class="rc-h"><div class="rc-t"><b>SEELE</b><span class="jp" lang="ja">ゼーレ · "soul"</span></div></div><div class="rc-k"><span class="lab">What they are</span><p>A hidden council that appears only as numbered black monoliths. NERV answers to them.</p></div><div class="rc-k"><span class="lab">What they want</span><p>To carry out the Human Instrumentality Project on a schedule laid down in ancient prophecy: scheduled Impacts that "purify" the world and force humanity into a new form.</p></div></div>
+      <div class="rc"><div class="rc-h"><div class="rc-t"><b>Gendo and NERV</b><span class="jp" lang="ja">ネルフ · "nerve"</span></div></div><div class="rc-k"><span class="lab">What they are</span><p>The agency that builds the Evas and fights the Angels. Publicly humanity's shield.</p></div><div class="rc-k"><span class="lab">What they want</span><p>Gendo follows SEELE's script while quietly rewriting its last page. His real goal is personal: to see his dead wife, Yui, again.</p></div></div>
+      <div class="rc"><div class="rc-h"><div class="rc-t"><b>WILLE</b><span class="jp" lang="ja">ヴィレ · "will"</span></div></div><div class="rc-k"><span class="lab">What they are</span><p>Appears in 3.0. Former NERV staff, led by Misato and Ritsuko, who mutinied after the Third Impact.</p></div><div class="rc-k"><span class="lab">What they want</span><p>To destroy NERV and every remaining Eva, and keep what's left of humanity alive.</p></div></div>
+      <div class="rc"><div class="rc-h"><div class="rc-t"><b>The Angels</b></div></div><div class="rc-k"><span class="lab">What they are</span><p>Unknowable. They never speak.</p></div><div class="rc-k"><span class="lab">What they want</span><p>To reach Lilith. Later in the story they become ingredients in other people's plans.</p></div></div>
+      <div class="rc"><div class="rc-h"><div class="rc-t"><b>Kaworu</b></div></div><div class="rc-k"><span class="lab">What they are</span><p>An Angel who sides with one human.</p></div><div class="rc-k"><span class="lab">What they want</span><p>Shinji's happiness, by whatever means.</p></div></div>
+      <div class="rc"><div class="rc-h"><div class="rc-t"><b>Shinji</b></div></div><div class="rc-k"><span class="lab">What they are</span><p>The person every plan needs.</p></div><div class="rc-k"><span class="lab">What they want</span><p>At first, to be needed. By the end, to clean up what his father started.</p></div></div>
+      </div>
+    <div class="prose" style="margin-top:20px">
+      <p><b>The Human Instrumentality Project</b> (<span lang="ja">人類補完計画</span>, literally "human completion plan") is the idea underneath all of it. People are separate from each other, so they are lonely and they hurt one another. Instrumentality proposes to fix that by dissolving everyone into a single being with no boundaries. The films treat this as a tempting and terrible answer to loneliness. Shinji's final answer to it is no.</p>
+    </div>
+
+    <h3 id="w-impacts">6. Impacts <span class="jp" lang="ja">インパクト</span></h3>
+    <div class="prose">
+      <p>An Impact is a forced reset of life on Earth: a ritual, carried out with god-like beings, that erases what exists to make room for something else. <span class="c c-i">Implied</span> The last film finally says what each one was for. The Second purified the sea, the Third the land, and the Fourth was meant to purify souls. <span class="c c-s">On screen</span></p>
+    </div>
+    <div class="cards" id="impact-table">
+      <div class="rc"><div class="rc-h"><div class="rc-t"><b>Second</b></div></div><p class="rc-l"><span class="lab">When</span>15 years before 1.0</p><div class="rc-k"><span class="lab">What sets it off</span><p>The four Adams awaken in Antarctica</p></div><div class="rc-k"><span class="lab">What stops it</span><p>Nothing; it runs its course</p></div><div class="rc-k"><span class="lab">What it leaves behind</span><p>Red, lifeless seas. Half of humanity dead.</p></div></div>
+      <div class="rc f2"><div class="rc-h"><div class="rc-t"><b>Near Third</b></div></div><p class="rc-l"><span class="lab">When</span>End of 2.0</p><div class="rc-k"><span class="lab">What sets it off</span><p>Shinji wills Unit-01 awake to pull Rei out of the 10th Angel</p></div><div class="rc-k"><span class="lab">What stops it</span><p>Kaworu, in Mark.06, spears Unit-01 from the sky</p></div><div class="rc-k"><span class="lab">What it leaves behind</span><p>Tokyo-3 flattened. Shinji, Rei and Unit-01 sealed away together.</p></div></div>
+      <div class="rc"><div class="rc-h"><div class="rc-t"><b>Third</b></div></div><p class="rc-l"><span class="lab">When</span>Between 2.0 and 3.0</p><div class="rc-k"><span class="lab">What sets it off</span><p>Never shown. It grows out of the Near Third. <span class="c c-i">Implied</span></p></div><div class="rc-k"><span class="lab">What stops it</span><p>Ryoji Kaji gives his life to halt it</p></div><div class="rc-k"><span class="lab">What it leaves behind</span><p>Red, "core-ized" land. Most people dead or turned into headless giants. Only pockets survive.</p></div></div>
+      <div class="rc f3"><div class="rc-h"><div class="rc-t"><b>Fourth</b></div></div><p class="rc-l"><span class="lab">When</span>End of 3.0, resumed in 3.0+1.0</p><div class="rc-k"><span class="lab">What sets it off</span><p>Shinji pulls the spears from Lilith; Unit-13 awakens with Kaworu as the trigger</p></div><div class="rc-k"><span class="lab">What stops it</span><p>Kaworu lets himself be killed; Mari ejects Shinji. Gendo restarts it later.</p></div><div class="rc-k"><span class="lab">What it leaves behind</span><p>The Geofront torn out of the ground. Shinji shattered.</p></div></div>
+      <div class="rc f4"><div class="rc-h"><div class="rc-t"><b>Another, then Additional</b></div></div><p class="rc-l"><span class="lab">When</span>Finale of 3.0+1.0</p><div class="rc-k"><span class="lab">What sets it off</span><p>Gendo, with Units 13 and 01, both spears and the Evangelion Imaginary</p></div><div class="rc-k"><span class="lab">What stops it</span><p>Shinji talks his father down, then uses a third spear</p></div><div class="rc-k"><span class="lab">What it leaves behind</span><p>Not an ending but a rewrite: a world with no Evangelions in it.</p></div></div>
+      </div>
+  </div>
+</section>
+
+<!-- ================= FILM 1 ================= -->
+<section id="film-1" class="f1">
+  <div class="wrap">
+    <div class="tcard">
+      <div class="tc-main">
+        <p class="tc-en"><small>Evangelion: 1.0</small>You Are<br>(Not) Alone.</p>
+        <p class="tc-kanji" lang="ja">序</p>
+      </div>
+      <div class="tc-foot"><span lang="ja">ヱヴァンゲリヲン新劇場版：序</span><span>JO · "PRELUDE" · 2007</span></div>
+    </div>
+    <dl class="meta" id="meta-1">
+      <div><dt>Released</dt><dd>1 September 2007</dd></div>
+      <div><dt>Runtime</dt><dd>98 min</dd></div>
+      <div><dt>Japan box office</dt><dd>¥2.0 billion</dd></div>
+      <div><dt>Covers</dt><dd>TV episodes 1–6</dd></div>
+      <div><dt>Theme song</dt><dd>Hikaru Utada, "Beautiful World"</dd></div>
+    </dl>
+    <p class="lede">A frightened boy is ordered into a war machine by a father who doesn't want him, and decides, barely, to stay.</p>
+    <h3>What happens</h3>
+    <ol class="beats">
+      <li><div><b>A summons.</b> As the 4th Angel comes ashore, fourteen-year-old Shinji Ikari arrives in Tokyo-3, called by a father he hasn't seen in years. Misato Katsuragi drives him into NERV headquarters. Gendo offers a choice that isn't one: pilot Evangelion Unit-01 now, or the badly injured Rei Ayanami goes out in his place. He gets in.</div></li>
+      <li><div><b>The first fight.</b> Shinji can barely make the Eva walk. The Angel breaks its arm and drives a spike through its head, and he blacks out. Unit-01 then moves by itself, goes berserk, and tears the Angel apart.</div></li>
+      <li><div><b>A life he didn't ask for.</b> Misato takes him in. At school a classmate, Toji, punches him because his little sister was hurt in the battle. When the 5th Angel attacks, Shinji ignores an order to retreat and kills it in a screaming knife charge. Then he runs away, is picked up by NERV security, and carries on.</div></li>
+      <li><div><b>The 6th Angel.</b> A floating blue crystal that reshapes itself to attack parks over the city and starts drilling down toward the Geofront. Its beam nearly boils Shinji alive the moment he launches. He refuses to pilot again.</div></li>
+      <li><div><b>What they are protecting.</b> Misato takes him to the bottom of the base and shows him Lilith. If the Angel reaches her, everyone dies. She tells him the whole staff is risking their lives alongside him. He agrees to try once more.</div></li>
+      <li><div><b>Operation Yashima.</b> NERV routes the entire electrical output of Japan into one prototype positron rifle. The first shot misses. Rei, in Unit-00, holds a shield against the return fire until it melts. The second shot kills the Angel. Shinji forces open Rei's scalding entry plug and, in tears, asks her to smile. She does.</div></li>
+      <li><div><b>Coda on the Moon.</b> A boy, Kaworu Nagisa, wakes inside one of a row of coffins on the lunar surface. He looks up at a shrouded giant under construction in front of him and says, like someone greeting an old acquaintance, that he is looking forward to seeing Shinji Ikari.</div></li>
+    </ol>
+    <div class="changed">
+      <div><h4>Changed from the 1995 series</h4>
+        <ul>
+          <li>The sea is red from the opening shot. In the original it stayed blue until the final scene of <i>The End of Evangelion</i>. Fans took this as the first hint that something came before this story.</li>
+          <li>Shinji is shown Lilith and told the stakes. The original hid her for most of the series.</li>
+          <li>The 6th Angel is rebuilt in CG as a constantly morphing shape, and Operation Yashima is far larger.</li>
+          <li>Kaworu appears at the end of film one. In the series he doesn't arrive until episode 24.</li>
+        </ul>
+      </div>
+      <div><h4>New words in this film</h4>
+        <div class="chips"><a href="#g-angel">Angel</a><a href="#g-eva">Evangelion</a><a href="#g-plug">Entry plug · LCL</a><a href="#g-atfield">A.T. Field</a><a href="#g-nerv">NERV</a><a href="#g-seele">SEELE</a><a href="#g-lilith">Lilith</a><a href="#g-tokyo3">Tokyo-3</a><a href="#g-ops">Operation Yashima</a></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FILM 2 ================= -->
+<section id="film-2" class="f2">
+  <div class="wrap">
+    <div class="tcard">
+      <div class="tc-main">
+        <p class="tc-en"><small>Evangelion: 2.0</small>You Can<br>(Not) Advance.</p>
+        <p class="tc-kanji" lang="ja">破</p>
+      </div>
+      <div class="tc-foot"><span lang="ja">ヱヴァンゲリヲン新劇場版：破</span><span>HA · "BREAK" · 2009</span></div>
+    </div>
+    <dl class="meta" id="meta-2">
+      <div><dt>Released</dt><dd>27 June 2009</dd></div>
+      <div><dt>Runtime</dt><dd>108 min</dd></div>
+      <div><dt>Japan box office</dt><dd>¥4.0 billion</dd></div>
+      <div><dt>Covers</dt><dd>Loosely, TV episodes 8–19</dd></div>
+      <div><dt>Theme song</dt><dd>Hikaru Utada, "Beautiful World (PLANiTb Acoustica Mix)"</dd></div>
+    </dl>
+    <p class="lede">The children start to become a family. Then one of them is nearly killed by another's Eva, and Shinji decides that saving one person is worth the world.</p>
+    <h3>What happens</h3>
+    <ol class="beats">
+      <li><div><b>A new pilot.</b> At NERV's Arctic base, a girl nobody has met, Mari Illustrious Makinami, takes a makeshift Eva, Unit-05, against the escaped 3rd Angel and blows up her own machine to kill it. Ryoji Kaji, watching from a distance, seems to have arranged the whole incident. Soon afterwards he hands Gendo a smuggled object called the <a href="#g-key">Key of Nebuchadnezzar</a>.</div></li>
+      <li><div><b>Asuka arrives.</b> The 7th Angel strides in across the sea and Asuka Shikinami Langley destroys it mid-air in Unit-02's debut. She moves in with Misato and Shinji. The 8th Angel falls from orbit and it takes all three Evas, working together for the first time, to catch it.</div></li>
+      <li><div><b>Something like a home.</b> Kaji takes the children to a sealed aquarium that preserves the ocean as it was before Second Impact. Shinji cooks lunches for everyone. Rei, moved by it, plans a dinner party to bring Shinji and his father together. Asuka, who insists she needs nobody, starts practising cooking too.</div></li>
+      <li><div><b>The Moon.</b> Gendo and Fuyutsuki fly out to inspect a base where SEELE is building a new Eva, Mark.06, to its own design. A boy sits on its fingertip in open space without a suit, watching them. It is Kaworu.</div></li>
+      <li><div><b>Unit-03.</b> Unit-04 vanishes along with an entire NERV branch in America, and Unit-03 is shipped to Japan. A treaty caps each country at three Evas, so Unit-02 is mothballed. The activation test falls on the day of Rei's dinner. Asuka volunteers so the dinner can go ahead, and admits on the way that she has started to like being around people.</div></li>
+      <li><div><b>The 9th Angel.</b> It was hiding inside Unit-03, and it takes the Eva over with Asuka still in the plug. Shinji refuses to fight. Gendo switches Unit-01 to the Dummy System, and Shinji is forced to sit inside while his own Eva rips Unit-03 apart and bites through the entry plug. Asuka survives, comatose and quarantined.</div></li>
+      <li><div><b>Shinji quits.</b> He turns Unit-01 on headquarters itself until he is knocked out, then walks away from NERV and from his father.</div></li>
+      <li><div><b>The 10th Angel.</b> The strongest yet breaks into the Geofront. Mari takes the sealed Unit-02 and unleashes Beast mode, and loses. Rei carries a bomb into the Angel by hand, and is swallowed whole. The Angel takes on a feminine shape, and NERV's defences now read it as one of their own.</div></li>
+      <li><div><b>Awakening.</b> Shinji runs back and climbs into Unit-01. When its power runs out, he refuses to stop. The Eva wakes, grows a halo, and becomes a being of light. He reaches into the Angel's core and pulls Rei out, not caring what it costs. Above them the sky opens: this is the start of the Third Impact.</div></li>
+      <li><div><b>After the credits.</b> A spear falls from orbit and pins Unit-01 in place. Kaworu descends in Mark.06 and says that this time, he will be the one to make Shinji happy.</div></li>
+    </ol>
+    <div class="changed">
+      <div><h4>Changed from the 1995 series</h4>
+        <ul>
+          <li>Mari did not exist. She was added to knock the story off its old rails.</li>
+          <li>Asuka, not Toji, is inside Unit-03. The victim is now someone at the centre of the story.</li>
+          <li>Rei and Asuka both reach toward other people of their own accord. The original versions never got that far.</li>
+          <li>Shinji's climactic choice is active and selfish in a way the original Shinji never managed, and the film ends in a catastrophe the series never reached.</li>
+        </ul>
+      </div>
+      <div><h4>New words in this film</h4>
+        <div class="chips"><a href="#g-adams">Adams</a><a href="#g-key">Key of Nebuchadnezzar</a><a href="#g-vatican">Vatican Treaty</a><a href="#g-dummy">Dummy System</a><a href="#g-beast">Beast mode</a><a href="#g-awakening">Awakening</a><a href="#g-impact">Near Third Impact</a><a href="#g-spears">Spears</a><a href="#g-moon">Tabgha Base</a></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FILM 3 ================= -->
+<section id="film-3" class="f3">
+  <div class="wrap">
+    <div class="tcard">
+      <div class="tc-main">
+        <p class="tc-en"><small>Evangelion: 3.0</small>You Can<br>(Not) Redo.</p>
+        <p class="tc-kanji">Q</p>
+      </div>
+      <div class="tc-foot"><span lang="ja">ヱヴァンゲリヲン新劇場版：Q</span><span>KYŪ · "QUICKENING" · 2012</span></div>
+    </div>
+    <dl class="meta" id="meta-3">
+      <div><dt>Released</dt><dd>17 November 2012</dd></div>
+      <div><dt>Runtime</dt><dd>95–96 min</dd></div>
+      <div><dt>Japan box office</dt><dd>¥5.3 billion</dd></div>
+      <div><dt>Covers</dt><dd>Nothing. All new.</dd></div>
+      <div><dt>Theme song</dt><dd>Hikaru Utada, "Sakura Nagashi"</dd></div>
+    </dl>
+    <p class="lede">Shinji wakes up fourteen years later to find that saving Rei destroyed the world, that everyone he knew now treats him as a weapon, and that the one person who is kind to him will not survive the film.</p>
+    <div class="prose"><p>This film withholds information on purpose. The audience is as lost as Shinji, and nobody on screen will explain. Most of what follows only becomes clear in the fourth film.</p></div>
+    <h3>What happens</h3>
+    <ol class="beats">
+      <li><div><b>Retrieval.</b> In orbit, Asuka and Mari fight off automated defenders to capture a cross-shaped container. Inside is Unit-01, with Shinji asleep in it.</div></li>
+      <li><div><b>The Wunder.</b> Shinji wakes aboard a flying battleship, the <a href="#g-wunder">AAA Wunder</a>, flagship of <a href="#g-wille">WILLE</a>. Misato, now its captain, will barely look at him. An explosive collar, the <a href="#g-dss">DSS Choker</a>, is locked around his neck: if he comes close to awakening an Eva again, it kills him. He is told never to pilot anything.</div></li>
+      <li><div><b>Fourteen years.</b> Asuka wears an eyepatch and has not aged a day, which she calls the <a href="#g-curse">curse of Eva</a>. Unit-01 has been turned into the ship's engine. When Shinji asks about Rei, he is told nothing was found in the plug except his old cassette player.</div></li>
+      <li><div><b>He leaves.</b> A NERV Eva, Mark.09, tears into the ship, and Shinji hears Rei's voice calling him. He goes with it. Misato has her thumb on the choker's trigger and can't press it.</div></li>
+      <li><div><b>The ruins.</b> What is left of NERV is Gendo, Fuyutsuki, a blank and unresponsive Rei, and Kaworu. Gendo tells Shinji only that he will pilot a new Eva, Unit-13, together with the boy. With nothing else to do, Shinji and Kaworu play piano duets, and Shinji finds the first person who seems glad he exists.</div></li>
+      <li><div><b>The truth.</b> Kaworu shows him the surface: red wasteland, headless giants, a crater where the city was. The awakening at the end of 2.0 led to the Third Impact, and most of humanity is gone. Then, over a game of shogi, Fuyutsuki tells him the rest. His mother is inside Unit-01. Rei is a copy of her, one of a series, and the Rei he saved is not the one living here. Shinji falls apart.</div></li>
+      <li><div><b>A way to undo it.</b> Kaworu takes the choker from Shinji's neck and fastens it on his own. He explains that two spears lie in Lilith's corpse far below, and that with both of them Unit-13 can repair the world. Shinji seizes on it.</div></li>
+      <li><div><b>Central Dogma.</b> They descend, and Asuka and Mari come after them to stop it. At the bottom Kaworu sees that something is wrong: the two spears should be different, and they are identical. He begs Shinji to stop. Shinji, who needs this to work, pulls them out anyway.</div></li>
+      <li><div><b>Fourth Impact.</b> It was Gendo's trap. The 12th Angel is released and absorbed, Kaworu is demoted from 1st Angel to 13th and becomes the trigger, and Unit-13 awakens and rises through the Earth. To stop it Kaworu drives the spears into their own Eva and lets the choker go off, smiling at Shinji as he dies. Mari ejects Shinji's plug and the Impact stalls.</div></li>
+      <li><div><b>Walking away.</b> Asuka hauls the catatonic Shinji out of his plug and across the red desert by the hand. The Rei clone, with no orders left, follows them.</div></li>
+    </ol>
+    <div class="changed">
+      <div><h4>Why it feels so different</h4>
+        <ul>
+          <li>No part of it comes from the series, apart from the shape of Kaworu's arc: he arrives, is loved, and dies by Shinji's side.</li>
+          <li>The preview at the end of 2.0 showed scenes that are not in this film. No official explanation has ever been given.</li>
+          <li>The Third Impact, the founding of WILLE and fourteen years of history all happen off-screen and are never shown.</li>
+          <li>The adults' coldness has reasons that only the next film gives. Misato cannot forgive herself for having told him to go.</li>
+        </ul>
+      </div>
+      <div><h4>New words in this film</h4>
+        <div class="chips"><a href="#g-wille">WILLE</a><a href="#g-wunder">AAA Wunder</a><a href="#g-dss">DSS Choker</a><a href="#g-curse">Curse of Eva</a><a href="#g-ayanami">Ayanami series</a><a href="#g-vessel">Vessel of the Adams</a><a href="#g-infinity">Infinities</a><a href="#g-nemesis">Nemesis series</a><a href="#g-spears">Longinus · Cassius</a><a href="#g-guf">Doors of Guf</a><a href="#g-lilin">Lilin</a></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FILM 4 ================= -->
+<section id="film-4" class="f4">
+  <div class="wrap">
+    <div class="tcard">
+      <div class="tc-main">
+        <p class="tc-en"><small>Evangelion: 3.0+1.0</small>Thrice Upon<br>a Time.</p>
+        <p class="tc-kanji kata" lang="ja">シン</p>
+      </div>
+      <div class="tc-foot"><span lang="ja">シン・エヴァンゲリオン劇場版:||</span><span>SHIN · "NEW / TRUE" · 2021</span></div>
+    </div>
+    <dl class="meta" id="meta-4">
+      <div><dt>Released</dt><dd>8 March 2021</dd></div>
+      <div><dt>Runtime</dt><dd>155 min</dd></div>
+      <div><dt>Japan box office</dt><dd>¥10.28 billion</dd></div>
+      <div><dt>Covers</dt><dd>Nothing. All new.</dd></div>
+      <div><dt>Theme song</dt><dd>Hikaru Utada, "One Last Kiss"</dd></div>
+    </dl>
+    <p class="lede">Shinji is put back together by ordinary kindness in a farming village, goes to face his father, and ends the story of Evangelion for good.</p>
+    <h3>What happens</h3>
+    <ol class="beats">
+      <li><div><b>Paris.</b> A WILLE team led by Ritsuko drops into the red, crystallised ruins of Paris to switch on a machine that reverses the damage. Mari holds off swarms of drone Evas overhead. The city turns back to stone and colour, and the Wunder collects the Eva parts stored there.</div></li>
+      <li><div><b>Village-3.</b> Asuka, Shinji and the Rei clone are picked up by a grown-up Kensuke and taken to a settlement of survivors. Toji is the village doctor, married to Hikari, with a baby daughter. About a thousand people farm, share rations, run a bathhouse, and live in converted railway carriages.</div></li>
+      <li><div><b>Two recoveries.</b> Shinji will not speak or eat. Asuka force-feeds him and he retreats to a ruin by the lake. Rei, meanwhile, is taken in by the village women. She plants rice, learns what "good morning", "thank you" and "goodbye" are for, holds a baby, and walks out to Shinji every day with food. When he finally asks why everyone is being kind to him, she says it is because they like him. He starts to work.</div></li>
+      <li><div><b>What the adults carried.</b> Shinji learns that Kaji died stopping the Third Impact, and that Misato had Kaji's son and chose never to meet him, believing the only thing she could do for him was fight. The boy lives here and doesn't know who his parents are.</div></li>
+      <li><div><b>Goodbye.</b> Rei's body cannot last outside NERV. She thanks Shinji, tells him she was happy here, and dissolves into LCL in front of him. Earlier this would have broken him. This time he grieves, and then asks to be taken back to the Wunder.</div></li>
+      <li><div><b>Antarctica.</b> Gendo has moved NERV's headquarters to the site of the Second Impact to finish what he started. The Wunder dives in against its own three sister ships, commanded by Fuyutsuki. Asuka and Mari drop onto Unit-13 to drive a stake through its core.</div></li>
+      <li><div><b>The trap.</b> The stake stops short. To force it home, Asuka pulls off her eyepatch and releases the Angel that has been sealed in her eye since Unit-03, turning herself into one. That was the piece Gendo needed. Unit-13 wakes and takes her.</div></li>
+      <li><div><b>Gendo, in person.</b> He walks onto the Wunder's deck. Ritsuko shoots him in the head and he puts himself back together: he gave up being human long ago. He takes Unit-01 out of the ship and descends with both Evas into a realm beneath reality.</div></li>
+      <li><div><b>Shinji stands up.</b> He asks to pilot. Two crew members who lost family in the catastrophe he set off turn guns on him, and Misato takes the bullet. She tells him she is still his guardian and that whatever he does is her responsibility too. Mari carries him down after his father.</div></li>
+      <li><div><b>Father and son.</b> Unit-01 and Unit-13 fight across Shinji's memories, perfectly matched, until Shinji puts down the spear and asks to talk instead. The rest is the <a href="#ending">ending</a>, covered in its own section below.</div></li>
+    </ol>
+    <div class="changed">
+      <div><h4>What sets it apart</h4>
+        <ul>
+          <li>The first hour is about rice paddies, greetings and babies. It is the series' argument made plain: this is the life worth saving.</li>
+          <li>Every adult who was cold in 3.0 gets a reason and a reconciliation.</li>
+          <li>Gendo, a closed book for twenty-five years, finally narrates his own inner life.</li>
+          <li>It ends outside animation altogether, in live-action footage of a real town.</li>
+        </ul>
+      </div>
+      <div><h4>New words in this film</h4>
+        <div class="chips"><a href="#g-village3">Village-3</a><a href="#g-kredit">KREDIT</a><a href="#g-lfield">L-Field</a><a href="#g-core">Core-ization</a><a href="#g-antil">Anti-L System</a><a href="#g-shikinami">Shikinami series</a><a href="#g-nhg">NHG ships</a><a href="#g-blackmoon">Black Moon</a><a href="#g-minus">Minus Space</a><a href="#g-golgotha">Golgotha Object</a><a href="#g-imaginary">Evangelion Imaginary</a><a href="#g-spears">Spear of Gaius</a><a href="#g-book">Book of Life</a><a href="#g-neon">Neon Genesis</a></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= ENDING ================= -->
+<section id="ending" class="f4">
+  <div class="wrap">
+    <p class="lab"><span lang="ja">結末</span> · The last forty minutes of 3.0+1.0</p>
+    <h2>The ending, step by step</h2>
+    <div class="prose"><p>The finale is where the films are at their most abstract. Here is the order of events in plain terms, followed by the readings people take from it.</p></div>
+    <h3>What happens</h3>
+    <ol class="beats">
+      <li><div><b>Below reality.</b> Gendo takes both Evas through a gate at the South Pole into <a href="#g-minus">Minus Space</a>, a realm human senses can't register. Because Shinji can't see it as it is, it shows up as places from his own memory: Tokyo-3, Misato's flat, a classroom. They look like film sets and miniatures because that is how the film chooses to picture borrowed memories. <span class="c c-s">On screen</span></div></li>
+      <li><div><b>The plan, finally stated.</b> At the centre of Minus Space stands the <a href="#g-golgotha">Golgotha Object</a>, a structure left by beings that were not human, and the one place where fate can be rewritten. There Gendo calls up the <a href="#g-imaginary">Evangelion Imaginary</a>, an Eva that exists only in imagination. Striking it with the spear of despair and the spear of hope would erase the line between what is real and what is imagined, for everyone, everywhere. That is the Additional Impact. In a world with no such line, his wife would exist again. <span class="c c-s">On screen</span></div></li>
+      <li><div><b>A fight nobody can win.</b> Unit-01 and Unit-13 mirror each other move for move. Shinji understands that force settles nothing here, and stops.</div></li>
+      <li><div><b>A conversation.</b> Shinji asks his father to talk, and holds out the old cassette player that used to be Gendo's. An A.T. Field flares up between them. Gendo is astonished to find that he is afraid of his own son. Then, for the first time in the whole franchise, he tells his own story. He was a solitary boy who preferred books and the piano to people. Yui was the one person who made the world bearable. After she died the pain was more than he could stand, and he pushed his son away because he believed he could only hurt him. He realises Yui was there in Shinji the whole time, holds the child he abandoned, and steps off the train.</div></li>
+      <li><div><b>Misato's delivery.</b> The two holy spears are used up. On the surface, Ritsuko and the crew forge a third from the Wunder's own spine: the Spear of Gaius, made by people, not handed down by gods. Misato evacuates everyone and flies the ship alone into the colossal figure rising over Antarctica, to put that spear in Shinji's hands. She dies in the blast, looking at a photograph of Shinji and her son together.</div></li>
+      <li><div><b>Three farewells.</b> Shinji now has the power to remake things, and spends it on other people first. He finds Asuka on a red beach, thanks her for having liked him, tells her he liked her too, and sends her on to somewhere she is wanted. He sees that Kaworu's wish to make him happy was really a wish to be happy himself, and releases him from a role he has played over and over. He finds the long-haired Rei who has been inside Unit-01 since 2.0 and tells her there is a life for her that has nothing to do with piloting.</div></li>
+      <li><div><b>Neon Genesis.</b> Shinji chooses to create a world in which Evangelions never have to exist. He means to pay for it himself, by running the spear through Unit-01 with him still inside. His mother, who has been in that Eva all along for exactly this moment, pushes him out. She and Gendo take the spear together. One after another, every Evangelion is pierced and disappears.</div></li>
+      <li><div><b>The beach.</b> Shinji waits alone on a shore while the picture itself breaks down into pencil drawings and rough layouts. Mari arrives, as she promised she would, and brings him out.</div></li>
+      <li><div><b>The station.</b> A platform in an ordinary town. Shinji is a grown man with a different voice. Across the tracks stand Rei, Kaworu and Asuka, adults now, strangers getting on with their day. Mari comes down the steps, takes the collar off his neck, and the two of them run up into the daylight. The camera lifts, and the drawing gives way to live-action aerial footage of a real city.</div></li>
+    </ol>
+
+    <h3>The three spears <span class="jp" lang="ja">槍</span></h3>
+    <div class="trio">
+      <div class="f3"><span class="g" lang="ja">絶望</span><b>Longinus · despair</b><p>A holy spear. Several existed at the Second Impact. It is what stops a god-like being in its tracks.</p></div>
+      <div class="f1"><span class="g" lang="ja">希望</span><b>Cassius · hope</b><p>Its counterpart, and the spear that halted the Near Third Impact. With one of each, an Impact can be steered.</p></div>
+      <div class="f4"><span class="g" lang="ja">意志</span><b>Gaius · will</b><p>Made by humans from the Wunder, and also called the Spear of WILLE. The one Shinji uses to rewrite the world.</p></div>
+    </div>
+    <p class="note">In 3.0 Kaworu expects to find one Longinus and one Cassius in Lilith's corpse. He finds two identical spears, which is how he knows they have been set up. The films never say who switched them. <span class="c c-i">Implied</span></p>
+
+    <h3>How people read it</h3>
+    <div class="reads">
+      <div><b>A rewrite, not a rewind</b><span class="c c-s">On screen</span><p>Shinji is explicit that he isn't turning back time. Nothing that happened is undone. He makes a new world where the machinery of the old one isn't needed.</p></div>
+      <div><b>Growing up</b><span class="c c-i">Implied</span><p>The pilots were frozen at fourteen by the curse of Eva. In the last scene they have aged, and Shinji's collar comes off. The story lets its children become adults.</p></div>
+      <div><b>A farewell to Evangelion itself</b><span class="c c-t">Fan reading</span><p>The film's tagline bids goodbye to all of Evangelion, and the finale takes that literally: every Eva is erased, and the animation strips itself down to sketches and then to real footage. Many viewers see Anno closing the whole 25-year project, old series included.</p></div>
+      <div><b>Out of the drawing, into the world</b><span class="c c-t">Fan reading</span><p>The 1997 film also cut to live action, and felt like a rebuke to its audience. This one ends in the director's own hometown and feels more like an invitation: the world outside is fine, go and live in it.</p></div>
+      <div><b>The father's turn</b><span class="c c-t">Fan reading</span><p>Anno was 35 when the series aired and 60 when this film opened. Viewers often read Gendo's confession as a director who once only identified with the son.</p></div>
+      <div><b>Why Mari?</b><span class="c c-t">Fan reading</span><p>She is the one main character with no roots in the 1995 series, so she can lead Shinji out of it. A popular theory says she stands for Anno's wife, the manga artist Moyoco Anno. Anno has flatly denied it.</p></div>
+    </div>
+
+    <h3>Still unanswered</h3>
+    <div class="reads">
+      <div><b>Is Rebuild a sequel, or a loop?</b><p>Kaworu talks as if he has met Shinji before. He wakes among a row of coffins. In the last film he says their names are both written in the <a href="#g-book">Book of Life</a> and that they have met many times. <span class="c c-s">On screen</span> That the films literally follow the 1997 ending is a theory the staff have never confirmed. <span class="c c-t">Fan reading</span></p></div>
+      <div><b>Who is Mari, really?</b><p>Fuyutsuki calls her "Maria Iscariot". She calls Gendo by a schoolmate's nickname. A woman who looks like her stands with Yui in an old photograph and in Gendo's memories. <span class="c c-s">On screen</span> The natural inference is that she is their contemporary, kept young by the curse of Eva. <span class="c c-i">Implied</span></p></div>
+      <div><b>What happened in the fourteen years?</b><p>Almost all of it is off-screen. Two official fragments exist, a short manga, <i>3.0 (−120 min.)</i>, and an animated short, <i>3.0 (−46h)</i>, and both cover only the hours just before 3.0 begins.</p></div>
+      <div><b>What exactly was the Third Impact?</b><p>Lilith's chamber was the epicentre, Mark.06 was used without a pilot, and Kaji died stopping it. <span class="c c-s">On screen</span> How it actually worked is never shown.</p></div>
+      <div><b>Where is the 11th Angel?</b><p>Never shown and never mentioned. Any identification is guesswork.</p></div>
+      <div><b>"Commander Nagisa"?</b><p>In the finale Kaji addresses Kaworu as his commanding officer. The film doesn't explain it. Official side material suggests Kaworu briefly headed NERV with Kaji as his deputy.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= GLOSSARY ================= -->
+<section id="glossary">
+  <div class="wrap">
+    <p class="lab"><span lang="ja">用語集</span> · Reference</p>
+    <h2>Glossary</h2>
+    <div class="gbar">
+      <div class="fchips" role="group" aria-label="Filter by kind">
+        <button type="button" data-filter="all" aria-pressed="true">All</button>
+        <button type="button" data-filter="being" aria-pressed="false">Beings</button>
+        <button type="button" data-filter="org" aria-pressed="false">Organisations</button>
+        <button type="button" data-filter="tech" aria-pressed="false">Evas &amp; hardware</button>
+        <button type="button" data-filter="relic" aria-pressed="false">Relics</button>
+        <button type="button" data-filter="event" aria-pressed="false">Plans &amp; events</button>
+        <button type="button" data-filter="cond" aria-pressed="false">Conditions</button>
+        <button type="button" data-filter="place" aria-pressed="false">Places</button>
+      </div>
+      <input id="q" class="search" type="search" enterkeyhint="search" autocomplete="off" placeholder="Search: spear, L-barrier, 使徒…" aria-label="Search the glossary">
+      <div class="grow"><span class="gcount" id="gcount" aria-live="polite"></span><button type="button" class="linkbtn" id="gall" aria-expanded="false">Expand all</button></div>
+    </div>
+
+    <div class="terms">
+      <details class="term" id="g-angel" data-cat="being"><summary class="th"><span class="tn">Angel</span><span class="jp" lang="ja">使徒</span></summary><p>Giant alien beings that attack one at a time. Each has a core and an A.T. Field. Numbered 1st to 13th in these films; only Lilith has a name.</p><div class="tmeta"><span class="cat">Being · from 1.0</span><span class="c c-s">On screen</span></div></details>
+      <details class="term" id="g-adams" data-cat="being"><summary class="th"><span class="tn">Adams</span><span class="jp" lang="ja">アダムス</span></summary><p>The four giants of light seen at the Second Impact. There is no single "Adam" in these films. What they are is never defined; the Evas appear to derive from them.</p><div class="tmeta"><span class="cat">Being · from 2.0</span><span class="c c-i">Implied</span></div></details>
+      <details class="term" id="g-lilith" data-cat="being"><summary class="th"><span class="tn">Lilith</span><span class="jp" lang="ja">リリス</span></summary><p>The 2nd Angel, a white giant crucified at the bottom of NERV. An Angel reaching her is said to cause the Third Impact. By 3.0 she is a headless corpse fused to Mark.06 and pinned by two spears, and she bursts when they are pulled.</p><div class="tmeta"><span class="cat">Being · from 1.0</span><span class="c c-s">On screen</span></div></details>
+      <details class="term" id="g-lilin" data-cat="being"><summary class="th"><span class="tn">Lilin</span><span class="jp" lang="ja">リリン</span></summary><p>Kaworu's and SEELE's word for human beings.</p><div class="tmeta"><span class="cat">Being</span><span class="c c-s">On screen</span></div></details>
+      <details class="term" id="g-vessel" data-cat="being"><summary class="th"><span class="tn">Vessel of the Adams</span><span class="jp" lang="ja">アダムスの器</span></summary><p>The name given to Mark.09 through Mark.12. Mari also calls Unit-13 a "survivor of the Adams". The phrase is used on screen and never explained; the usual reading is that these Evas are containers for the four giants.</p><div class="tmeta"><span class="cat">Being · from 3.0</span><span class="c c-i">Implied</span></div></details>
+      <details class="term" id="g-infinity" data-cat="being"><summary class="th"><span class="tn">Infinities</span><span class="jp" lang="ja">インフィニティ</span></summary><p>The red, mostly headless, Eva-like giants scattered across the world after the Third Impact. They are what living things were turned into. In the finale they change back into people and animals.</p><div class="tmeta"><span class="cat">Being · from 3.0</span><span class="c c-s">On screen</span></div></details>
+      <details class="term" id="g-ayanami" data-cat="being"><summary class="th"><span class="tn">Ayanami series</span><span class="jp" lang="ja">アヤナミシリーズ</span></summary><p>Rei is one of a line of clones based on Yui Ikari. The Rei of 1.0 and 2.0 stays inside Unit-01. The Rei of 3.0 is another clone, credited as "Rei Ayanami (tentative name)", with no memory of Shinji. The villagers call her Sokkuri-san, "Miss Look-alike".</p><div class="tmeta"><span class="cat">Being · from 3.0</span><span class="c c-s">On screen</span></div></details>
+      <details class="term" id="g-shikinami" data-cat="being"><summary class="th"><span class="tn">Shikinami series</span><span class="jp" lang="ja">式波シリーズ</span></summary><p>The last film reveals that Asuka is a clone as well, the sole survivor of a batch of children raised to compete as pilots. Her need to be the best and to need nobody starts there. An "original" Asuka appears inside Unit-13 and is not explained.</p><div class="tmeta"><span class="cat">Being · 3.0+1.0</span><span class="c c-s">On screen</span></div></details>
+
+      <details class="term" id="g-nerv" data-cat="org"><summary class="th"><span class="tn">NERV</span><span class="jp" lang="ja">ネルフ</span></summary><p>German for "nerve". The agency that builds the Evas and fights the Angels from beneath Tokyo-3. By 3.0 it has shrunk to Gendo, Fuyutsuki, clones and unmanned Evas.</p><div class="tmeta"><span class="cat">Organisation · from 1.0</span><span class="c c-s">On screen</span></div></details>
+      <details class="term" id="g-seele" data-cat="org"><summary class="th"><span class="tn">SEELE</span><span class="jp" lang="ja">ゼーレ</span></summary><p>German for "soul". Seven monoliths that give NERV its orders, never seen as people. Gendo says they changed the form of their souls and gave humanity its civilisation. Fuyutsuki switches them off in 3.0. In the 1995 series they were simply old men.</p><div class="tmeta"><span class="cat">Organisation · from 1.0</span><span class="c c-s">On screen</span></div></details>
+      <details class="term" id="g-wille" data-cat="org"><summary class="th"><span class="tn">WILLE</span><span class="jp" lang="ja">ヴィレ</span></summary><p>German for "will". Former NERV staff under Misato, sworn to destroy NERV and every Eva. Its founding is not shown.</p><div class="tmeta"><span class="cat">Organisation · from 3.0</span><span class="c c-s">On screen</span></div></details>
+      <details class="term" id="g-kredit" data-cat="org"><summary class="th"><span class="tn">KREDIT</span><span class="jp" lang="ja">クレーディト</span></summary><p>WILLE's support body. It supplies and protects survivor settlements such as Village-3. Misato's son works for it.</p><div class="tmeta"><span class="cat">Organisation · 3.0+1.0</span><span class="c c-s">On screen</span></div></details>
+      <details class="term" id="g-vatican" data-cat="org"><summary class="th"><span class="tn">Vatican Treaty</span><span class="jp" lang="ja">バチカン条約</span></summary><p>An agreement that caps each country at three active Evas. It is why Unit-02 is sealed when Unit-03 arrives in 2.0.</p><div class="tmeta"><span class="cat">Rule · 2.0</span><span class="c c-s">On screen</span></div></details>
+
+      <details class="term" id="g-eva" data-cat="tech"><summary class="th"><span class="tn">Evangelion</span><span class="jp" lang="ja">エヴァンゲリオン</span></summary><p>An "artificial human": a living giant in restraining armour, piloted through a neural link. Not a robot. See the <a href="#w-eva">diagram</a> above.</p><div class="tmeta"><span class="cat">Hardware · from 1.0</span><span class="c c-s">On screen</span></div></details>
+      <details class="term" id="g-plug" data-cat="tech"><summary class="th"><span class="tn">Entry plug and LCL</span><span class="jp" lang="ja">エントリープラグ・L.C.L.</span></summary><p>The cockpit capsule inserted into the Eva's spine, and the amber liquid that fills it, which the pilot breathes. People who lose their physical form in these films turn into LCL.</p><div class="tmeta"><span class="cat">Hardware · from 1.0</span><span class="c c-s">On screen</span></div></details>
+      <details class="term" id="g-sync" data-cat="tech"><summary class="th"><span class="tn">Sync ratio and plug depth</span><span class="jp" lang="ja">シンクロ率・プラグ深度</span></summary><p>How far pilot and Eva have merged. High means powerful. Too deep and, as Ritsuko warns in 2.0, the pilot can no longer come back as a human being.</p><div class="tmeta"><span class="cat">Hardware · from 1.0</span><span class="c c-s">On screen</span></div></details>
+      <details class="term" id="g-atfield" data-cat="tech"><summary class="th"><span class="tn">A.T. Field</span><span class="jp" lang="ja">A.T.フィールド</span></summary><p>The barrier projected by Angels and Evas. It is also a metaphor that becomes literal: the wall that makes each person a separate self. Gendo produces one when he is afraid of Shinji.</p><div class="tmeta"><span class="cat">Hardware · from 1.0</span><span class="c c-s">On screen</span></div></details>
+      <details class="term" id="g-dummy" data-cat="tech"><summary class="th"><span class="tn">Dummy System</span><span class="jp" lang="ja">ダミーシステム</span></summary><p>An autopilot that lets an Eva fight without its pilot's consent. Used once, in 2.0, with Shinji trapped inside watching.</p><div class="tmeta"><span class="cat">Hardware · 2.0</span><span class="c c-s">On screen</span></div></details>
+      <details class="term" id="g-beast" data-cat="tech"><summary class="th"><span class="tn">Beast mode</span><span class="jp" lang="ja">ザ・ビースト</span></summary><p>A hidden command that releases Unit-02's human limiters. The Eva hunches, bares fangs and fights like an animal. Mari uses it in 2.0, Asuka in 3.0 ("Code 777"), and Asuka goes further still in the last film ("Code 999").</p><div class="tmeta"><span class="cat">Hardware · from 2.0</span><span class="c c-s">On screen</span></div></details>
+      <details class="term" id="g-awakening" data-cat="tech"><summary class="th"><span class="tn">Awakening</span><span class="jp" lang="ja">覚醒</span></summary><p>An Eva breaking past the limits that hold it at a human level and becoming god-like, with a halo and wings of light. It opens the Doors of Guf and starts an Impact. Unit-01 awakens in 2.0, Unit-13 in 3.0 and again in the last film.</p><div class="tmeta"><span class="cat">Hardware · from 2.0</span><span class="c c-s">On screen</span></div></details>
+      <details class="term" id="g-dss" data-cat="tech"><summary class="th"><span class="tn">DSS Choker</span><span class="jp" lang="ja">DSSチョーカー</span></summary><p>"Deification Shutdown System". An explosive collar that kills its wearer if their Eva starts to awaken. Shinji's passes to Kaworu and kills him. The adult Shinji is still wearing one in the final scene, until Mari takes it off.</p><div class="tmeta"><span class="cat">Hardware · from 3.0</span><span class="c c-s">On screen</span></div></details>
+      <details class="term" id="g-wunder" data-cat="tech"><summary class="th"><span class="tn">AAA Wunder</span><span class="jp" lang="ja">ヴンダー</span></summary><p>"Miracle". WILLE's flying battleship, an "Autonomous Assault Ark" taken from NERV and powered by Unit-01. Kaji meant it as an ark to carry Earth's species to safety. Misato turned it into a warship.</p><div class="tmeta"><span class="cat">Hardware · from 3.0</span><span class="c c-s">On screen</span></div></details>
+      <details class="term" id="g-nhg" data-cat="tech"><summary class="th"><span class="tn">NHG ships</span><span class="jp" lang="ja">NHG</span></summary><p>The Wunder's class. It began as the first of four, Buße ("atonement"). Its sisters fight for NERV in the last film: Erlösung ("redemption"), Erbsünde ("original sin") and Gebet ("prayer"), each driven by one of the Mark.09–12 Evas.</p><div class="tmeta"><span class="cat">Hardware · 3.0+1.0</span><span class="c c-s">On screen</span></div></details>
+      <details class="term" id="g-antil" data-cat="tech"><summary class="th"><span class="tn">Anti-L System and sealing pillars</span><span class="jp" lang="ja">アンチLシステム・封印柱</span></summary><p>Technology that holds back or reverses core-ization. Tall black pillars ring Village-3 to keep it liveable. A larger installation restores Paris.</p><div class="tmeta"><span class="cat">Hardware · 3.0+1.0</span><span class="c c-s">On screen</span></div></details>
+      <details class="term" id="g-nemesis" data-cat="tech"><summary class="th"><span class="tn">Mark.04 and the Nemesis series</span><span class="jp" lang="ja">ネーメズィスシリーズ</span></summary><p>NERV's unmanned Evas, which barely look humanoid. Codes 4A and 4B guard Unit-01 in orbit. 4C, the Nemesis series, attacks the Wunder. The 44A flyers, 44B power units and 4444C cannon defend Paris, and the skeletal Mark.07 swarm fills the last battle.</p><div class="tmeta"><span class="cat">Hardware · from 3.0</span><span class="c c-s">On screen</span></div></details>
+
+      <details class="term" id="g-spears" data-cat="relic"><summary class="th"><span class="tn">The spears</span><span class="jp" lang="ja">ロンギヌス・カシウス・ガイウス</span></summary><p>Longinus is the spear of despair and Cassius the spear of hope. Together they can steer an Impact. Gaius, the Spear of WILLE, is made by humans once the holy pair are spent. The 1995 series had only Longinus.</p><div class="tmeta"><span class="cat">Relic · from 2.0</span><span class="c c-s">On screen</span></div></details>
+      <details class="term" id="g-key" data-cat="relic"><summary class="th"><span class="tn">Key of Nebuchadnezzar</span><span class="jp" lang="ja">ネブカドネザルの鍵</span></summary><p>The object Kaji delivers to Gendo in 2.0. Gendo used it on himself, gaining knowledge beyond the laws of this world and giving up his humanity. It is why a bullet through the head doesn't stop him. How it works is never explained.</p><div class="tmeta"><span class="cat">Relic · from 2.0</span><span class="c c-i">Implied</span></div></details>
+      <details class="term" id="g-scrolls" data-cat="relic"><summary class="th"><span class="tn">Dead Sea Scrolls</span><span class="jp" lang="ja">死海文書</span></summary><p>The prophecy SEELE treats as a timetable for the Angels and the Impacts. Everyone in power is working from a script; the conflict is over who gets to write its last page.</p><div class="tmeta"><span class="cat">Relic · from 1.0</span><span class="c c-s">On screen</span></div></details>
+      <details class="term" id="g-book" data-cat="relic"><summary class="th"><span class="tn">Book of Life</span><span class="jp" lang="ja">生命の書</span></summary><p>Kaworu says his name and Shinji's are both written in it, which is why they keep meeting. The clearest on-screen hint that this story has happened more than once.</p><div class="tmeta"><span class="cat">Relic · 3.0+1.0</span><span class="c c-s">On screen</span></div></details>
+      <details class="term" id="g-sdat" data-cat="relic"><summary class="th"><span class="tn">The cassette player</span><span class="jp" lang="ja">S-DAT</span></summary><p>Shinji's old tape player, once his father's. He uses it to shut the world out, and it loops between tracks 25 and 26. In 2.0 it clicks forward to 27. Fans note that the original series had 26 episodes. In the finale Shinji hands it back to Gendo.</p><div class="tmeta"><span class="cat">Relic · from 1.0</span><span class="c c-t">Fan reading</span></div></details>
+
+      <details class="term" id="g-instrumentality" data-cat="event"><summary class="th"><span class="tn">Human Instrumentality Project</span><span class="jp" lang="ja">人類補完計画</span></summary><p>The plan to end human loneliness by ending human separateness: forcing everyone to evolve into a single being without boundaries. SEELE's version and Gendo's version differ; Shinji refuses both.</p><div class="tmeta"><span class="cat">Plan · from 1.0</span><span class="c c-s">On screen</span></div></details>
+      <details class="term" id="g-impact" data-cat="event"><summary class="th"><span class="tn">Impact</span><span class="jp" lang="ja">インパクト</span></summary><p>A forced reset of life on Earth. Second: the sea. Near Third: interrupted. Third: the land. Fourth: souls. Another and Additional: Gendo's own additions to the script. See the <a href="#w-impacts">table</a> above. Exactly where the Fourth ends and the last two begin is argued over by fans.</p><div class="tmeta"><span class="cat">Event · throughout</span><span class="c c-s">On screen</span></div></details>
+      <details class="term" id="g-neon" data-cat="event"><summary class="th"><span class="tn">Neon Genesis</span><span class="jp" lang="ja">ネオンジェネシス</span></summary><p>Shinji's final act: rewriting the world into one that never needed Evangelions. It is also the first half of the 1995 series' English title, spoken aloud twenty-five years late.</p><div class="tmeta"><span class="cat">Event · 3.0+1.0</span><span class="c c-s">On screen</span></div></details>
+      <details class="term" id="g-ops" data-cat="event"><summary class="th"><span class="tn">The named operations</span><span class="jp" lang="ja">作戦</span></summary><p>Yashima (1.0): all of Japan's electricity into one sniper shot. US (3.0): stealing Unit-01 back from orbit. Yamato (3.0+1.0): the Wunder's assault on NERV at the South Pole.</p><div class="tmeta"><span class="cat">Event</span><span class="c c-s">On screen</span></div></details>
+
+      <details class="term" id="g-curse" data-cat="cond"><summary class="th"><span class="tn">Curse of Eva</span><span class="jp" lang="ja">エヴァの呪縛</span></summary><p>Eva pilots stop ageing. Asuka and Mari still look fourteen after fourteen years. No cause is given.</p><div class="tmeta"><span class="cat">Condition · from 3.0</span><span class="c c-s">On screen</span></div></details>
+      <details class="term" id="g-lfield" data-cat="cond"><summary class="th"><span class="tn">L-barrier density</span><span class="jp" lang="ja">L結界密度</span></summary><p>A measure of how hostile a place is to ordinary life after the Impacts. Where it is high, the land is red and people can't survive unprotected. What the "L" stands for isn't stated.</p><div class="tmeta"><span class="cat">Condition · from 3.0</span><span class="c c-s">On screen</span></div></details>
+      <details class="term" id="g-core" data-cat="cond"><summary class="th"><span class="tn">Core-ization</span><span class="jp" lang="ja">コア化</span></summary><p>Land, sea and cities turned into the same red matter as an Angel's core. It is the reason the world is red.</p><div class="tmeta"><span class="cat">Condition · 3.0+1.0</span><span class="c c-s">On screen</span></div></details>
+      <details class="term" id="g-pattern" data-cat="cond"><summary class="th"><span class="tn">Pattern Blue</span><span class="jp" lang="ja">パターン青</span></summary><p>The sensor reading that confirms something is an Angel.</p><div class="tmeta"><span class="cat">Condition · from 1.0</span><span class="c c-s">On screen</span></div></details>
+      <details class="term" id="g-guf" data-cat="cond"><summary class="th"><span class="tn">Doors of Guf</span><span class="jp" lang="ja">ガフの扉</span></summary><p>The opening that appears in the sky when an Impact begins. Minus Space lies beyond it. The name comes from the Guf, the storehouse of souls in Jewish tradition.</p><div class="tmeta"><span class="cat">Condition · from 2.0</span><span class="c c-s">On screen</span></div></details>
+
+      <details class="term" id="g-tokyo3" data-cat="place"><summary class="th"><span class="tn">Tokyo-3 and the Geofront</span><span class="jp" lang="ja">第3新東京市・ジオフロント</span></summary><p>The fortress city built to intercept Angels, and the cavern beneath it that holds NERV headquarters. Both are gone by 3.0.</p><div class="tmeta"><span class="cat">Place · from 1.0</span><span class="c c-s">On screen</span></div></details>
+      <details class="term" id="g-dogma" data-cat="place"><summary class="th"><span class="tn">Central and Terminal Dogma</span><span class="jp" lang="ja">セントラルドグマ・ターミナルドグマ</span></summary><p>The shaft beneath NERV headquarters and the chamber at its bottom, where Lilith hangs.</p><div class="tmeta"><span class="cat">Place · from 1.0</span><span class="c c-s">On screen</span></div></details>
+      <details class="term" id="g-bethany" data-cat="place"><summary class="th"><span class="tn">Bethany Base</span><span class="jp" lang="ja">ベタニアベース</span></summary><p>NERV's Arctic facility, where the 3rd Angel was held. Destroyed in the opening of 2.0.</p><div class="tmeta"><span class="cat">Place · 2.0</span><span class="c c-s">On screen</span></div></details>
+      <details class="term" id="g-moon" data-cat="place"><summary class="th"><span class="tn">Tabgha Base</span><span class="jp" lang="ja">タブハベース</span></summary><p>SEELE's construction site on the Moon, where Mark.06 is built and Kaworu waits.</p><div class="tmeta"><span class="cat">Place · from 1.0</span><span class="c c-s">On screen</span></div></details>
+      <details class="term" id="g-village3" data-cat="place"><summary class="th"><span class="tn">Village-3</span><span class="jp" lang="ja">第3村</span></summary><p>A settlement of about a thousand survivors, kept liveable by a ring of sealing pillars. Where Shinji recovers.</p><div class="tmeta"><span class="cat">Place · 3.0+1.0</span><span class="c c-s">On screen</span></div></details>
+      <details class="term" id="g-blackmoon" data-cat="place"><summary class="th"><span class="tn">Black Moon</span><span class="jp" lang="ja">黒き月</span></summary><p>The vast dark sphere that the Geofront was part of. It tears out of the ground during the Fourth Impact in 3.0. Gendo takes it to Antarctica and reforges it into spears.</p><div class="tmeta"><span class="cat">Place · from 3.0</span><span class="c c-s">On screen</span></div></details>
+      <details class="term" id="g-minus" data-cat="place"><summary class="th"><span class="tn">Minus Space</span><span class="jp" lang="ja">マイナス宇宙</span></summary><p>The realm beyond the Doors of Guf, entered at the South Pole. Humans can't perceive it, so it appears to Shinji as his own memories. Some subtitles call it the Anti-Universe.</p><div class="tmeta"><span class="cat">Place · 3.0+1.0</span><span class="c c-s">On screen</span></div></details>
+      <details class="term" id="g-golgotha" data-cat="place"><summary class="th"><span class="tn">Golgotha Object</span><span class="jp" lang="ja">ゴルゴダオブジェクト</span></summary><p>A cross-shaped structure inside Minus Space, left by beings that were not human. The one place where fate can be rewritten, and where Gendo goes to find Yui.</p><div class="tmeta"><span class="cat">Place · 3.0+1.0</span><span class="c c-s">On screen</span></div></details>
+      <details class="term" id="g-imaginary" data-cat="place"><summary class="th"><span class="tn">Evangelion Imaginary</span><span class="jp" lang="ja">エヴァンゲリオン・イマジナリー</span></summary><p>An Eva that has no physical existence, only an imagined one. Its existence was predicted by Misato's father. It appears as a black Lilith, then as a colossal, unsettlingly lifelike Rei. Striking it with both spears would merge imagination and reality.</p><div class="tmeta"><span class="cat">Being · 3.0+1.0</span><span class="c c-s">On screen</span></div></details>
+    </div>
+    <p class="note" id="gnone" hidden>No term matches. Try a shorter search, or switch the filter back to All.</p>
+    <p class="note">Tap a term to open it. Anywhere else on the page, tapping a dotted-underlined word shows its entry without losing your place.</p>
+
+    <h3 id="roster">The Evangelions, unit by unit</h3>
+    <div class="cards">
+      <div class="rc"><div class="rc-h"><div class="rc-t code">Unit-00</div></div><p class="rc-l"><span class="lab">Pilot</span>Rei</p><p class="rc-b">The prototype. Shields Shinji during Operation Yashima.</p><p class="rc-l"><span class="lab">How it ends</span>Swallowed by the 10th Angel in 2.0</p></div>
+      <div class="rc"><div class="rc-h"><div class="rc-t code">Unit-01</div></div><p class="rc-l"><span class="lab">Pilot</span>Shinji</p><p class="rc-b">Carries Yui's soul. Goes berserk in 1.0, awakens in 2.0, spends fourteen years sealed in orbit, then serves as the Wunder's engine.</p><p class="rc-l"><span class="lab">How it ends</span>Speared together with Unit-13 in the finale</p></div>
+      <div class="rc"><div class="rc-h"><div class="rc-t code">Unit-02</div></div><p class="rc-l"><span class="lab">Pilot</span>Asuka; Mari once, in 2.0</p><p class="rc-b">Red. Rebuilt after every film: Unit-02′ in 3.0, then New Unit-02α in the last film, patched with parts from another machine.</p><p class="rc-l"><span class="lab">How it ends</span>Self-destructs in 3.0; destroyed by Unit-13 in 3.0+1.0</p></div>
+      <div class="rc"><div class="rc-h"><div class="rc-t code">Unit-03</div></div><p class="rc-l"><span class="lab">Pilot</span>Asuka, as test pilot</p><p class="rc-b">Shipped in from the United States. Taken over by the 9th Angel.</p><p class="rc-l"><span class="lab">How it ends</span>Torn apart by Unit-01 under the Dummy System</p></div>
+      <div class="rc"><div class="rc-h"><div class="rc-t code">Unit-04</div></div><p class="rc-l"><span class="lab">Pilot</span>None</p><p class="rc-b">Only mentioned.</p><p class="rc-l"><span class="lab">How it ends</span>Vanishes in an accident along with its whole base</p></div>
+      <div class="rc"><div class="rc-h"><div class="rc-t code">Unit-05</div></div><p class="rc-l"><span class="lab">Pilot</span>Mari</p><p class="rc-b">A provisional, four-legged stopgap stationed at Bethany Base.</p><p class="rc-l"><span class="lab">How it ends</span>Self-destructs to kill the 3rd Angel</p></div>
+      <div class="rc"><div class="rc-h"><div class="rc-t code">Mark.06</div></div><p class="rc-l"><span class="lab">Pilot</span>Kaworu</p><p class="rc-b">Built on the Moon by SEELE. Stops the Near Third Impact. Later run unmanned and used in the Third.</p><p class="rc-l"><span class="lab">How it ends</span>Found fused to Lilith; beheaded in 3.0</p></div>
+      <div class="rc"><div class="rc-h"><div class="rc-t code">Unit-08</div></div><p class="rc-l"><span class="lab">Pilot</span>Mari</p><p class="rc-b">Pink. Her machine from 3.0 onward. In the finale it absorbs Mark.09 to Mark.12 so that it can carry Shinji into Minus Space.</p><p class="rc-l"><span class="lab">How it ends</span>The last Evangelion to vanish</p></div>
+      <div class="rc"><div class="rc-h"><div class="rc-t code">Mark.09</div></div><p class="rc-l"><span class="lab">Pilot</span>The Rei clone of 3.0</p><p class="rc-b">A Vessel of the Adams. Regrows its own head. A second one seizes control of the Wunder.</p><p class="rc-l"><span class="lab">How it ends</span>Destroyed in 3.0</p></div>
+      <div class="rc"><div class="rc-h"><div class="rc-t code">Mark.10–12</div></div><p class="rc-l"><span class="lab">Pilot</span>None</p><p class="rc-b">With the second Mark.09, the engines of the four NHG ships.</p><p class="rc-l"><span class="lab">How it ends</span>Absorbed by Unit-08</p></div>
+      <div class="rc"><div class="rc-h"><div class="rc-t code">Unit-13</div></div><p class="rc-l"><span class="lab">Pilot</span>Shinji and Kaworu; later Gendo</p><p class="rc-b">Two cockpits, four arms. Built to trigger the Fourth Impact. It has no A.T. Field of its own, so drones generate one for it. Unit-01's twin and opposite.</p><p class="rc-l"><span class="lab">How it ends</span>Speared together with Unit-01</p></div>
+      </div>
+  </div>
+</section>
+
+<!-- ================= MAKING OF ================= -->
+<section id="making">
+  <div class="wrap">
+    <p class="lab"><span lang="ja">制作</span> · Behind the films</p>
+    <h2>How the films got made</h2>
+    <div class="prose">
+      <p>The plan announced in 2006 was four parts in about a year. It took fourteen. The story of the production runs alongside the story on screen, and it helps explain why the films change so much as they go.</p>
+    </div>
+
+    <h3>A new studio and a statement</h3>
+    <div class="prose">
+      <p>The original Evangelion (a 26-episode TV series in 1995–96 and two films in 1997) was made at Gainax, the studio Hideaki Anno had helped found. For the new films he set up his own company, <b>Khara</b>, in May 2006. He later explained that he wanted a fresh atmosphere, control over the budget, and a guarantee that the staff would share in the returns. The project was announced that September under the working title <i>Rebuild of Evangelion</i>.</p>
+      <p>In February 2007, posters went up in Japanese cinemas carrying a message from Anno. Its argument: anime had stagnated, and in twelve years nothing newer than Evangelion had appeared. He wanted to win back teenage audiences and make something a newcomer could walk into. He also described Evangelion as a story of repetition, about someone who meets the same ordeal again and again and keeps getting back up. Fans have been quoting that line as evidence for the loop theory ever since.</p>
+    </div>
+
+    <h3>The plan, and what happened instead</h3>
+    <ol class="tl">
+      <li><span class="when">Sep 2006</span><div class="what"><b>Four parts, one year</b><p>Announced schedule: part one in early summer 2007, part two in spring 2008, parts three and four as a double bill in early summer 2008. Planned lengths were 90, 90 and 45 + 45 minutes.</p></div></li>
+      <li class="f1"><span class="when">Sep 2007</span><div class="what"><b>1.0 opens</b><p>It began as a re-edit of the TV footage with about a hundred new shots. Tests of the old 16mm film, digitally processed, looked poor, so the team redid everything digitally from the surviving original drawings and used CG for some Angels and vehicles.</p></div></li>
+      <li class="f2"><span class="when">Jun 2009</span><div class="what"><b>2.0 opens, a year late</b><p>The producer asked for a new heroine. Anno wanted an outside element that would break the old structure and left much of Mari's character to director Kazuya Tsurumaki. Asuka's surname was changed because her background had changed, and to tell returning fans that this was no longer the same story. From here Anno said he was aiming at an entirely new work.</p></div></li>
+      <li class="f3"><span class="when">Nov 2012</span><div class="what"><b>3.0 opens</b><p>It played with a ten-minute Studio Ghibli miniature-effects short, <i>Giant God Warrior Appears in Tokyo</i>, directed by Shinji Higuchi. The film itself earned more than its predecessors and split audiences sharply.</p></div></li>
+      <li><span class="when">2013–2015</span><div class="what"><b>Anno stops</b><p>In a statement published in April 2015 he wrote that he fell into depression after 3.0 and could not go to the studio at all during 2013. He credited his wife, his friends, and Hayao Miyazaki, who cast him as the lead voice in <i>The Wind Rises</i>.</p></div></li>
+      <li><span class="when">2016</span><div class="what"><b>Shin Godzilla</b><p>Anno wrote and directed Toho's Godzilla revival, which pushed the last Evangelion film back again.</p></div></li>
+      <li class="f4"><span class="when">Jul 2019</span><div class="what"><b>The first ten minutes, free</b><p>The Paris sequence was shown simultaneously at outdoor screens across Japan and at events in Paris, Los Angeles and Shanghai.</p></div></li>
+      <li class="f4"><span class="when">2020–2021</span><div class="what"><b>Two pandemic delays</b><p>Release was set for 27 June 2020, then 23 January 2021. COVID-19 took both dates.</p></div></li>
+      <li class="f4"><span class="when">8 Mar 2021</span><div class="what"><b>3.0+1.0 opens, on a Monday</b><p>It became the first Anno film to pass ¥10 billion in Japan and the country's top-grossing film of the year. It reached Prime Video in more than 240 countries and territories on 13 August 2021.</p></div></li>
+    </ol>
+
+    <h3>Each film out-earned the last</h3>
+    <div class="bars" role="img" aria-label="Japan box office in billions of yen: 1.0 earned 2.0, 2.0 earned 4.0, 3.0 earned 5.3, and 3.0+1.0 earned 10.28.">
+      <div class="bar-row" title="Evangelion: 1.0 — ¥2.0 billion"><span class="bl">1.0 · 2007</span><span class="bv">¥2.0 bn</span><div class="bt"><div class="bf" style="width:19.5%"></div></div></div>
+      <div class="bar-row" title="Evangelion: 2.0 — ¥4.0 billion"><span class="bl">2.0 · 2009</span><span class="bv">¥4.0 bn</span><div class="bt"><div class="bf" style="width:38.9%"></div></div></div>
+      <div class="bar-row" title="Evangelion: 3.0 — ¥5.3 billion"><span class="bl">3.0 · 2012</span><span class="bv">¥5.3 bn</span><div class="bt"><div class="bf" style="width:51.6%"></div></div></div>
+      <div class="bar-row" title="Evangelion: 3.0+1.0 — ¥10.28 billion"><span class="bl">3.0+1.0 · 2021</span><span class="bv">¥10.28 bn</span><div class="bt"><div class="bf" style="width:100.0%"></div></div></div>
+    </div>
+    <p class="note">Japan box office, from the Motion Picture Producers Association of Japan's annual lists. Worldwide totals differ between trackers and are left out.</p>
+
+    <h3>How the last film was shot</h3>
+    <div class="prose">
+      <p>NHK followed Anno through the production for a documentary broadcast in March 2021, with a longer cut a month later whose title counts the shoot at 1,214 days. It showed a director trying to get away from his own habits:</p>
+    </div>
+    <ul class="src big">
+      <li>He did not want to start from storyboards, the normal first step in anime, because that would limit the film to what he could already imagine.</li>
+      <li>Actors were recorded in motion capture mainly so the team could move a virtual camera around them and hunt for angles. Anno ended up operating that camera himself.</li>
+      <li>The script for the opening act was thrown out after about nine months, following a staff screening of the rough version.</li>
+      <li>A physical model of Village-3 was built at 1/45 scale, roughly nine metres by four, to plan the shots.</li>
+    </ul>
+
+    <h3>Reading the titles</h3>
+    <div class="decode">
+      <div><span class="g" lang="ja">序 · 破 · 急</span><p><i>Jo-ha-kyū</i>: the three-part rhythm of classical Japanese court music and Noh theatre. A slow opening, a break, a rapid finish. The first three films are named for it.</p></div>
+      <div><span class="g lat">Q</span><p>The third film swaps the character 急 for the letter Q, which sounds the same in Japanese. The preview at the end of 2.0 glosses it as "Quickening".</p></div>
+      <div><span class="g" lang="ja">ヱヴァンゲリヲン</span><p>The first three films spell the name with two archaic characters, ヱ and ヲ. It sounds identical and looks slightly off. The last film goes back to the 1995 spelling, エヴァンゲリオン. No official reason has been given.</p></div>
+      <div><span class="g lat">(Not)</span><p>Each English subtitle holds a statement and its denial at once: you are alone, you are not alone. That is how viewers read it. <span class="c c-t">Fan reading</span></p></div>
+      <div><span class="g" lang="ja">シン</span><p>Written in phonetic script, <i>shin</i> could be 新 "new", 真 "true" or 神 "god". Anno has used the same open-ended prefix for his Godzilla, Ultraman and Kamen Rider films. <span class="c c-t">Fan reading</span></p></div>
+      <div><span class="g lat">:||</span><p>The final title ends with the end-repeat sign from sheet music: go back and play that section again. It suits a story about repetition, though Khara has never said what it means.</p></div>
+      <div><span class="g lat">3.0+1.0</span><p>Not 4.0. Usually read as the third film plus one more attempt at it. <span class="c c-t">Fan reading</span></p></div>
+      <div><span class="g lat">Thrice Upon a Time</span><p>The title of a 1980 time-travel novel by James P. Hogan. Evangelion finales have a habit of borrowing science-fiction titles. The link is unconfirmed.</p></div>
+    </div>
+
+    <h3>Who made them</h3>
+    <div class="cards">
+      <div class="rc"><div class="rc-h"><div class="rc-t"><b>Chief director, screenplay</b></div></div><p class="rc-l"><span class="lab">All four films</span>Hideaki Anno</p></div>
+      <div class="rc"><div class="rc-h"><div class="rc-t"><b>Directors</b></div></div><p class="rc-l"><span class="lab">1.0 and 2.0</span>Masayuki, Kazuya Tsurumaki</p><p class="rc-l"><span class="lab">3.0</span>Masayuki, Mahiro Maeda, Kazuya Tsurumaki</p><p class="rc-l"><span class="lab">3.0+1.0</span>Kazuya Tsurumaki, Katsuichi Nakayama, Mahiro Maeda</p></div>
+      <div class="rc"><div class="rc-h"><div class="rc-t"><b>Music</b></div></div><p class="rc-l"><span class="lab">All four films</span>Shiro Sagisu</p></div>
+      <div class="rc"><div class="rc-h"><div class="rc-t"><b>Character design</b></div></div><p class="rc-l"><span class="lab">1.0, 2.0 and 3.0</span>Yoshiyuki Sadamoto</p><p class="rc-l"><span class="lab">3.0+1.0</span>Credited as a design team</p></div>
+      <div class="rc"><div class="rc-h"><div class="rc-t"><b>Mecha design</b></div></div><p class="rc-l"><span class="lab">1.0, 2.0 and 3.0</span>Ikuto Yamashita</p><p class="rc-l"><span class="lab">3.0+1.0</span>Ikuto Yamashita and others</p></div>
+      <div class="rc"><div class="rc-h"><div class="rc-t"><b>Theme songs</b></div></div><p class="rc-l"><span class="lab">All four films</span>Hikaru Utada</p></div>
+      </div>
+    <p class="note">One detail worth knowing: in 2.0, two gentle Japanese school songs play over the film's most violent scenes, sung by Megumi Hayashibara, the voice of Rei.</p>
+
+    <h3>How they were received</h3>
+    <div class="prose">
+      <p>1.0 was warmly received in Japan, though some critics abroad found it too close to the original. 2.0 was praised for its pace and action and doubled the first film's takings. 3.0 earned more again and divided viewers more than any other entry; several prominent Japanese critics were dismissive. 3.0+1.0 won the Japan Academy prize for animation and drew the strongest reviews of the four, with fans still split over the ending.</p>
+    </div>
+
+    <h3>Afterwards</h3>
+    <div class="prose">
+      <p>Khara and Gainax ended up in court. Khara had lent its old parent ¥100 million in 2014, sued in 2016, and won in June 2017. Gainax filed for bankruptcy in May 2024 and was formally dissolved in December 2025. Khara now holds both the Evangelion rights and the Gainax name.</p>
+    </div>
+
+    <h3 id="sources">Sources and caveats</h3>
+    <div class="prose">
+      <p>Plot summaries are written from the films. Terms and lore were checked against the EvaGeeks wiki and the Japanese Wikipedia glossary; EvaGeeks' pages for the final film are thin, so details there lean on Japanese sources. Where sources disagreed, this page gives a range (3.0's runtime is listed as 95 or 96 minutes) or leaves the number out.</p>
+    </div>
+    <ul class="src">
+      <li><a href="https://wiki.evageeks.org/Angels">EvaGeeks wiki</a>, including its <a href="https://wiki.evageeks.org/Guides:Evangelion_3.33_FAQ">3.33 FAQ</a> and <a href="https://wiki.evageeks.org/Guides:Evangelion_3.0%2B1.0_FAQ">3.0+1.0 FAQ</a></li>
+      <li><a href="https://ja.wikipedia.org/wiki/新世紀エヴァンゲリオンの用語一覧">Japanese Wikipedia glossary of Evangelion terms</a> and <a href="https://en.wikipedia.org/wiki/Rebuild_of_Evangelion">English Wikipedia on the tetralogy</a></li>
+      <li><a href="http://www.eiren.org/toukei/">Motion Picture Producers Association of Japan</a>, annual box-office lists</li>
+      <li><a href="https://www.evangelion.jp/final.html">Official site for the final film</a>, staff credits</li>
+      <li>Anime News Network on <a href="https://www.animenewsnetwork.com/news/2007-02-20/hideaki-anno-releases-statement-about-new-evangelion-movies">Anno's 2007 statement</a>, the <a href="https://www.animenewsnetwork.com/interest/2015-12-21/evangelion-films-increasing-postponement-laid-out/.96792">history of delays</a>, and <a href="https://www.animenewsnetwork.com/news/2025-12-10/anime-studio-gainax-formally-dissolved-after-bankruptcy-concludes/.231956">Gainax's dissolution</a></li>
+      <li><a href="https://soranews24.com/2015/04/02/evangelion-creator-hideaki-anno-opens-up-about-his-latest-bout-with-depression-movie-delays/">SoraNews24</a> on Anno's 2015 statement about his depression</li>
+      <li><a href="https://www.famitsu.com/news/202104/16218073.html">Famitsu</a> and <a href="https://www.cinematoday.jp/news/N0122631">Cinema Today</a> on the NHK documentary</li>
+      <li><a href="https://www.j-cast.com/2022/03/09432664.html?p=all">J-CAST</a> on Anno's denial that Mari is modelled on his wife</li>
+    </ul>
+  </div>
+</section>
+</main>
+<footer>
+  <div class="wrap"><p>An unofficial viewer's guide. Evangelion and its characters belong to Khara. No film imagery is used here; every diagram on this page is an original schematic.</p></div>
+</footer>
+
+<div class="bar" id="bar">
+  <div class="bar-in">
+    <button type="button" class="bar-main" id="open-toc" aria-haspopup="dialog"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h10"/></svg><span class="t"><span class="l">Contents</span><span class="now" id="now">Rebuild of Evangelion</span></span></button>
+    <button type="button" class="bar-btn" id="open-lookup" aria-haspopup="dialog"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg><span>Look up</span></button>
+    <button type="button" class="bar-btn" id="to-top" aria-label="Back to top"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg></button>
+  </div>
+</div>
+
+<dialog class="sheet" id="toc" aria-labelledby="toc-title">
+  <div class="sh-h"><div class="sh-t" id="toc-title" tabindex="-1" autofocus>Contents</div><button type="button" class="sh-x" data-close aria-label="Close">×</button></div>
+  <div class="sh-b">
+    <ul class="toc">
+      <li><a href="#premise" data-short="Premise"><span class="k" lang="ja" aria-hidden="true">あ</span><span><b>The story in one minute</b><span class="s">Premise, cast, the films at a glance</span></span></a></li>
+      <li><a href="#world" data-short="The world"><span class="k" lang="ja" aria-hidden="true">世</span><span><b>The world in six ideas</b><span class="s">Setting and background</span></span></a><ul class="toc sub"><li><a href="#w-second">1. The world already ended once</a></li><li><a href="#w-angels">2. Angels</a></li><li><a href="#w-eva">3. Evangelions</a></li><li><a href="#w-under">4. What is buried under Tokyo-3</a></li><li><a href="#w-factions">5. Who wants what</a></li><li><a href="#w-impacts">6. Impacts</a></li></ul></li>
+      <li class="f1"><a href="#film-1" data-short="1.0 · You Are (Not) Alone"><span class="k" lang="ja" aria-hidden="true">序</span><span><b>1.0 You Are (Not) Alone</b><span class="s">2007 · the plot, beat by beat</span></span></a></li>
+      <li class="f2"><a href="#film-2" data-short="2.0 · You Can (Not) Advance"><span class="k" lang="ja" aria-hidden="true">破</span><span><b>2.0 You Can (Not) Advance</b><span class="s">2009</span></span></a></li>
+      <li class="f3"><a href="#film-3" data-short="3.0 · You Can (Not) Redo"><span class="k" aria-hidden="true">Q</span><span><b>3.0 You Can (Not) Redo</b><span class="s">2012</span></span></a></li>
+      <li class="f4"><a href="#film-4" data-short="3.0+1.0 · Thrice Upon a Time"><span class="k" lang="ja" aria-hidden="true">シン</span><span><b>3.0+1.0 Thrice Upon a Time</b><span class="s">2021</span></span></a></li>
+      <li class="f4"><a href="#ending" data-short="The ending"><span class="k" lang="ja" aria-hidden="true">結</span><span><b>The ending, step by step</b><span class="s">The finale, its readings, open questions</span></span></a></li>
+      <li><a href="#glossary" data-short="Glossary"><span class="k" lang="ja" aria-hidden="true">語</span><span><b>Glossary</b><span class="s">48 terms, searchable</span></span></a><ul class="toc sub"><li><a href="#roster">The Evangelions, unit by unit</a></li></ul></li>
+      <li><a href="#making" data-short="Making of"><span class="k" lang="ja" aria-hidden="true">制</span><span><b>How the films got made</b><span class="s">Production history, titles, staff</span></span></a><ul class="toc sub"><li><a href="#sources">Sources and caveats</a></li></ul></li>
+    </ul>
+    <div class="set">
+      <div class="set-row"><span class="lab">Text size</span><div class="seg" role="group" aria-label="Text size">
+        <button type="button" data-scale="0.92" aria-label="Smaller">A−</button><button type="button" data-scale="1" aria-label="Default">A</button><button type="button" data-scale="1.12" aria-label="Larger">A+</button><button type="button" data-scale="1.25" aria-label="Largest">A++</button></div></div>
+      <div class="set-row"><span class="lab">Appearance</span><div class="seg" role="group" aria-label="Appearance">
+        <button type="button" data-theme-set="auto">Auto</button><button type="button" data-theme-set="light">Light</button><button type="button" data-theme-set="dark">Dark</button></div></div>
+    </div>
+  </div>
+</dialog>
+
+<dialog class="sheet" id="lookup" aria-labelledby="lk-title">
+  <div class="sh-h"><button type="button" class="sh-back" id="lk-back" hidden>← All terms</button><div class="sh-t" id="lk-title" tabindex="-1" autofocus>Look up a term</div><button type="button" class="sh-x" data-close aria-label="Close">×</button></div>
+  <div class="sh-b" id="lk-list-view">
+    <div class="lk-search"><input id="lq" class="search" type="search" enterkeyhint="search" autocomplete="off" placeholder="Search 48 terms" aria-label="Search terms"></div>
+    <ul class="lk-list" id="lk-list"></ul>
+    <p class="note" id="lk-none" hidden>No term matches.</p>
+  </div>
+  <div class="sh-b" id="lk-term-view" hidden>
+    <div class="lk-term" id="lk-term"></div>
+    <a class="btn" id="lk-open" data-go href="#glossary">Show in the glossary</a>
+  </div>
+</dialog>
+
+<script>
+(function(){
+  var root=document.documentElement;
+  function $(s,c){return (c||document).querySelector(s);}
+  function $$(s,c){return [].slice.call((c||document).querySelectorAll(s));}
+  function store(k,v){try{localStorage.setItem(k,v);}catch(e){}}
+  function read(k){try{return localStorage.getItem(k);}catch(e){return null;}}
+
+  /* ---------- glossary section: filter, search, expand ---------- */
+  var chips=$$('.fchips button'), q=$('#q'), terms=$$('details.term'),
+      count=$('#gcount'), none=$('#gnone'), allBtn=$('#gall'), cat='all';
+  function visible(){return terms.filter(function(t){return !t.hidden;});}
+  function syncAll(){
+    var v=visible(), open=v.length>0&&v.every(function(t){return t.open;});
+    allBtn.textContent=open?'Collapse all':'Expand all';
+    allBtn.setAttribute('aria-expanded',open?'true':'false');
+  }
+  function apply(){
+    var s=(q.value||'').trim().toLowerCase(), hits=[];
+    terms.forEach(function(t){
+      var ok=(cat==='all'||t.getAttribute('data-cat')===cat)&&(!s||t.textContent.toLowerCase().indexOf(s)>-1);
+      t.hidden=!ok; if(ok){hits.push(t);}
+    });
+    // a narrow search shows its answers straight away; clearing it folds them back
+    terms.forEach(function(t){if(t.getAttribute('data-auto')){t.open=false;t.removeAttribute('data-auto');}});
+    if(s&&hits.length<=6){hits.forEach(function(t){if(!t.open){t.open=true;t.setAttribute('data-auto','1');}});}
+    count.textContent=hits.length+' of '+terms.length+' terms';
+    none.hidden=hits.length>0;
+    syncAll();
+  }
+  function setCat(c){
+    cat=c;
+    chips.forEach(function(b){b.setAttribute('aria-pressed',b.getAttribute('data-filter')===c?'true':'false');});
+    apply();
+  }
+  function resetFilter(){if(q.value||cat!=='all'){q.value='';setCat('all');}}
+  chips.forEach(function(b){b.addEventListener('click',function(){setCat(b.getAttribute('data-filter'));});});
+  q.addEventListener('input',apply);
+  allBtn.addEventListener('click',function(){
+    var v=visible(), open=v.every(function(t){return t.open;});
+    v.forEach(function(t){t.open=!open;t.removeAttribute('data-auto');});
+    syncAll();
+  });
+  terms.forEach(function(t){t.addEventListener('toggle',syncAll);});
+  apply();
+
+  /* ---------- bottom sheets ---------- */
+  // Opening a sheet adds one history entry, so the phone's Back button or swipe closes it instead of leaving the page.
+  var toc=$('#toc'), lookup=$('#lookup'), sheets=[toc,lookup],
+      canModal=!!(toc&&typeof toc.showModal==='function'), unwinding=false, queued=null, navTo=null;
+  function settle(){unwinding=false;var f=queued;queued=null;if(f){f();}}
+  function openSheet(d){
+    if(d.open){return;}
+    if(unwinding){queued=function(){openSheet(d);};return;}
+    d.showModal(); root.classList.add('lock'); bar.classList.remove('down');
+    try{history.pushState({sheet:d.id},'');}catch(e){}
+  }
+  sheets.forEach(function(d){
+    if(!d){return;}
+    d.addEventListener('close',function(){
+      root.classList.remove('lock');
+      var mine=!!(history.state&&history.state.sheet===d.id), id=navTo; navTo=null;
+      if(id){
+        // leaving through a link: the sheet's entry becomes the destination, so Back returns to where the reader was
+        if(mine){try{history.replaceState(null,'','#'+id);}catch(e){} var el=reveal(id); if(el){el.scrollIntoView();}}
+        else{go(id);}
+      }else if(mine){
+        unwinding=true; history.back();
+        setTimeout(function(){if(unwinding){settle();}},1500);
+      }
+    });
+    d.addEventListener('click',function(e){if(e.target===d){d.close();}});
+    $$('[data-close]',d).forEach(function(b){b.addEventListener('click',function(){d.close();});});
+  });
+  window.addEventListener('popstate',function(){
+    if(unwinding){settle();return;}
+    sheets.forEach(function(d){if(d&&d.open){d.close();}});
+  });
+
+  /* ---------- look-up sheet ---------- */
+  var lkList=$('#lk-list'), lq=$('#lq'), lkNone=$('#lk-none'), lkTitle=$('#lk-title'), lkBack=$('#lk-back'),
+      viewList=$('#lk-list-view'), viewTerm=$('#lk-term-view'), lkTerm=$('#lk-term'), lkOpen=$('#lk-open');
+  terms.forEach(function(t){
+    var li=document.createElement('li'), b=document.createElement('button');
+    b.type='button'; b.innerHTML=$('summary',t).innerHTML; b.setAttribute('data-term',t.id);
+    b.setAttribute('data-text',t.textContent.toLowerCase());
+    li.appendChild(b); lkList.appendChild(li);
+  });
+  function filterList(){
+    var s=(lq.value||'').trim().toLowerCase(), n=0;
+    $$('button',lkList).forEach(function(b){
+      var ok=!s||b.getAttribute('data-text').indexOf(s)>-1;
+      b.parentNode.hidden=!ok; if(ok){n++;}
+    });
+    lkNone.hidden=n>0;
+  }
+  lq.addEventListener('input',filterList);
+  function showList(){
+    viewTerm.hidden=true; viewList.hidden=false; lkBack.hidden=true;
+    lkTitle.textContent='Look up a term';
+  }
+  function showTerm(id){
+    var t=document.getElementById(id); if(!t){return false;}
+    lkTerm.innerHTML='';
+    var h=document.createElement('div'); h.className='th'; h.innerHTML=$('summary',t).innerHTML; lkTerm.appendChild(h);
+    [].slice.call(t.children).forEach(function(c){if(c.tagName!=='SUMMARY'){lkTerm.appendChild(c.cloneNode(true));}});
+    lkOpen.setAttribute('href','#'+id);
+    viewList.hidden=true; viewTerm.hidden=false; lkBack.hidden=false;
+    lkTitle.textContent='Glossary';
+    viewTerm.scrollTop=0;
+    return true;
+  }
+  lkBack.addEventListener('click',showList);
+  lkList.addEventListener('click',function(e){
+    var b=e.target.closest('button[data-term]'); if(b){showTerm(b.getAttribute('data-term'));}
+  });
+
+  /* ---------- in-page links ---------- */
+  function reveal(id){
+    var el=document.getElementById(id); if(!el){return null;}
+    if(el.tagName==='DETAILS'){resetFilter();el.open=true;}
+    return el;
+  }
+  function go(id){
+    if(!reveal(id)){return;}
+    if(location.hash==='#'+id){document.getElementById(id).scrollIntoView();}
+    else{location.hash=id;}
+  }
+  document.addEventListener('click',function(e){
+    var a=e.target&&e.target.closest?e.target.closest('a[href^="#"]'):null; if(!a){return;}
+    var id=a.getAttribute('href').slice(1), d=a.closest('dialog'); if(!id){return;}
+    if(id.indexOf('g-')===0&&!a.hasAttribute('data-go')&&canModal){
+      // a glossary term: explain it in place instead of throwing the reader to the far end of the page
+      if(showTerm(id)){e.preventDefault();openSheet(lookup);}
+      return;
+    }
+    if(d){e.preventDefault();navTo=id;d.close();return;}
+    reveal(id);
+  });
+  function onHash(){var id=location.hash.slice(1), el=id&&reveal(id); if(el&&el.tagName==='DETAILS'){el.scrollIntoView();}}
+  window.addEventListener('hashchange',onHash);
+  onHash();
+
+  /* ---------- bottom bar: where you are, progress, hide while reading ---------- */
+  var bar=$('#bar'), prog=$('#prog'), now=$('#now'), lastY=window.pageYOffset, ticking=false;
+  $('#open-toc').addEventListener('click',function(){if(canModal){openSheet(toc);}else{location.hash='premise';}});
+  $('#open-lookup').addEventListener('click',function(){
+    if(!canModal){location.hash='glossary';return;}
+    lq.value='';filterList();showList();openSheet(lookup);viewList.scrollTop=0;
+  });
+  $('#to-top').addEventListener('click',function(){window.scrollTo(0,0);});
+  function onScroll(){
+    ticking=false;
+    var y=window.pageYOffset, max=root.scrollHeight-window.innerHeight;
+    prog.style.transform='scaleX('+(max>0?Math.max(0,Math.min(1,y/max)):0)+')';
+    if(Math.abs(y-lastY)>8){
+      if(y>lastY&&y>200&&y<max-120&&!bar.contains(document.activeElement)){bar.classList.add('down');}
+      else{bar.classList.remove('down');}
+      lastY=y;
+    }
+  }
+  window.addEventListener('scroll',function(){if(!ticking){ticking=true;requestAnimationFrame(onScroll);}},{passive:true});
+  onScroll();
+
+  var tocLinks=$$('.toc > li > a'), names={};
+  tocLinks.forEach(function(a){names[a.getAttribute('href').slice(1)]={a:a,label:a.getAttribute('data-short')};});
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(es){
+      es.forEach(function(e){
+        if(!e.isIntersecting){return;}
+        tocLinks.forEach(function(a){a.removeAttribute('aria-current');});
+        var n=names[e.target.id];
+        if(n){n.a.setAttribute('aria-current','true');now.textContent=n.label;}
+        else{now.textContent='Rebuild of Evangelion';}
+      });
+    },{rootMargin:'-45% 0px -50% 0px'});
+    Object.keys(names).forEach(function(id){var el=document.getElementById(id);if(el){io.observe(el);}});
+    io.observe($('.hero'));
+  }
+
+  /* ---------- headline: fill the width with whatever face is actually in use ---------- */
+  var h1=$('.hero h1'), wide=$('.hero h1 span:last-child');
+  function fitH1(){
+    h1.style.fontSize='';
+    var avail=h1.clientWidth, w=wide.offsetWidth, fs=parseFloat(getComputedStyle(h1).fontSize);
+    if(avail>0&&w>0){h1.style.fontSize=Math.max(28,Math.min(170,Math.floor(fs*avail/w*0.985)))+'px';}
+  }
+  function fontCheck(){
+    var ok=false;
+    document.fonts.forEach(function(f){if(f.status==='loaded'&&f.family.replace(/["']/g,'')==='Noto Serif Display'){ok=true;}});
+    if(ok){root.classList.add('fonts-ok');}
+    fitH1();
+  }
+  fitH1();
+  if(document.fonts&&document.fonts.forEach){
+    if(document.fonts.ready){document.fonts.ready.then(fontCheck);}
+    if(document.fonts.addEventListener){document.fonts.addEventListener('loadingdone',fontCheck);}
+  }
+  var rt; window.addEventListener('resize',function(){clearTimeout(rt);rt=setTimeout(fitH1,120);});
+
+  /* ---------- reader settings ---------- */
+  var COL={dark:'#0b0a0f',light:'#f6f5f9'};
+  function setTheme(t,save){
+    if(t==='light'||t==='dark'){root.setAttribute('data-theme',t);}else{t='auto';root.removeAttribute('data-theme');}
+    $$('meta[name="theme-color"]').forEach(function(m){
+      m.setAttribute('content',t==='auto'?COL[m.getAttribute('data-scheme')]:COL[t]);
+    });
+    $$('[data-theme-set]').forEach(function(b){b.setAttribute('aria-pressed',b.getAttribute('data-theme-set')===t?'true':'false');});
+    if(save){store('eva-theme',t);}
+  }
+  function setScale(s,save){
+    if(['0.92','1','1.12','1.25'].indexOf(s)<0){s='1';}
+    root.style.setProperty('--scale',s);
+    $$('[data-scale]').forEach(function(b){b.setAttribute('aria-pressed',b.getAttribute('data-scale')===s?'true':'false');});
+    if(save){store('eva-scale',s);}
+    fitH1();
+  }
+  $$('[data-theme-set]').forEach(function(b){b.addEventListener('click',function(){setTheme(b.getAttribute('data-theme-set'),true);});});
+  $$('[data-scale]').forEach(function(b){b.addEventListener('click',function(){setScale(b.getAttribute('data-scale'),true);});});
+  setTheme(read('eva-theme')||'auto',false);
+  setScale(read('eva-scale')||'1',false);
+})();
+</script>
+</body>
+</html>
